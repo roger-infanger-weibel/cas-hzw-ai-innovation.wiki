@@ -1,3 +1,4 @@
+```sql
 WITH StuendlicheDaten AS (
     -- Schritt 1: 15-Minuten-Werte auf Stunden-Ebene aggregieren
     SELECT 
@@ -32,9 +33,11 @@ SymbolischeDaten AS (
 SELECT 
     datum,
     GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '') AS sax_string
+   ,LENGTH(GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '')) AS sax_string_len
 FROM 
     SymbolischeDaten
 GROUP BY 
     datum
 ORDER BY 
-    datum; 
+    datum;
+```
