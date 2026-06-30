@@ -13,7 +13,7 @@ WITH StuendlicheDaten AS (
     FROM 
         pls_fetch_current
     WHERE 
-        day >= '2026-01-01'
+        day >= '2026-06-01'
         AND total > 0 -- Verhindert Division durch 0, falls Datenfehler vorliegen
     GROUP BY 
         day, 
