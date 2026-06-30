@@ -1,4 +1,5 @@
-```sql
+
+```
 WITH StuendlicheDaten AS (
     -- Schritt 1: 15-Minuten-Werte auf Stunden-Ebene aggregieren
     SELECT 
@@ -41,3 +42,4 @@ GROUP BY
 ORDER BY 
     datum;
 ```
+
