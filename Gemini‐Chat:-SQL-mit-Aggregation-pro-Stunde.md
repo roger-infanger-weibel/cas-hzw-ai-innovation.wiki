@@ -1,5 +1,5 @@
 
-```
+```sql
 WITH StuendlicheDaten AS (
     -- Schritt 1: 15-Minuten-Werte pro Parkhaus und Stunde aggregieren
     SELECT 
