@@ -1,9 +1,12 @@
 
 ```
 WITH StuendlicheDaten AS (
-    -- Schritt 1: 15-Minuten-Werte auf Stunden-Ebene aggregieren
+    -- Schritt 1: 15-Minuten-Werte pro Parkhaus und Stunde aggregieren
     SELECT 
         day AS datum,
+        city,
+        id,
+        name,
         HOUR(fetch_ts) AS stunde,
         -- Berechnung der durchschnittlichen Belegung in Prozent pro Stunde
         AVG(((total - free) / total) * 100) AS avg_belegung_prozent
@@ -14,12 +17,18 @@ WITH StuendlicheDaten AS (
         AND total > 0 -- Verhindert Division durch 0, falls Datenfehler vorliegen
     GROUP BY 
         day, 
+        city,
+        id,
+        name,
         HOUR(fetch_ts)
 ),
 SymbolischeDaten AS (
     -- Schritt 2: Prozentwerte in SAX-Symbole übersetzen
     SELECT 
         datum,
+        city,
+        id,
+        name,
         stunde,
         CASE 
             WHEN avg_belegung_prozent BETWEEN 0 AND 20 THEN 'A'
@@ -30,16 +39,27 @@ SymbolischeDaten AS (
     FROM 
         StuendlicheDaten
 )
--- Schritt 3: Die Symbole pro Tag zu einer Zeichenkette zusammenfügen
+-- Schritt 3: Die Symbole pro Parkhaus und Tag zu einer Zeichenkette zusammenfügen
 SELECT 
     datum,
-    GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '') AS sax_string
-   ,LENGTH(GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '')) AS sax_string_len
+    city,
+    id,
+    name,
+    GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '') AS sax_string,
+    LENGTH(GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '')) AS sax_string_len
 FROM 
     SymbolischeDaten
 GROUP BY 
-    datum
+    datum,
+    city,
+    id,
+    name
+-- Filtert unvollständige Tage heraus (nur Tage mit exakt 24 Stunden)
+HAVING 
+    sax_string_len = 24
 ORDER BY 
-    datum;
+    datum,
+    city,
+    name;
 ```
 
