@@ -4,6 +4,8 @@ WITH StuendlicheDaten AS (
     -- Schritt 1: 15-Minuten-Werte pro Parkhaus und Stunde aggregieren
     SELECT 
         day AS datum,
+        weekday(day) as wochentag,
+        month(day) as monat,
         city,
         id,
         name,
@@ -17,6 +19,8 @@ WITH StuendlicheDaten AS (
         AND total > 0 -- Verhindert Division durch 0, falls Datenfehler vorliegen
     GROUP BY 
         day, 
+        weekday(day),
+    	month(day),
         city,
         id,
         name,
@@ -25,10 +29,12 @@ WITH StuendlicheDaten AS (
 SymbolischeDaten AS (
     -- Schritt 2: Prozentwerte in SAX-Symbole übersetzen
     SELECT 
-        datum,
         city,
         id,
         name,
+        monat,
+        wochentag,
+        datum,
         stunde,
         CASE 
             WHEN avg_belegung_prozent BETWEEN 0 AND 20 THEN 'A'
@@ -41,11 +47,14 @@ SymbolischeDaten AS (
 )
 -- Schritt 3: Die Symbole pro Parkhaus und Tag zu einer Zeichenkette zusammenfügen
 SELECT 
-    datum,
-    city,
-    id,
-    name,
-    GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '') AS sax_string,
+        city,
+        id,
+        name,
+        monat,
+        wochentag,
+        datum,
+	    name,
+GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '') AS sax_string,
     LENGTH(GROUP_CONCAT(symbol ORDER BY stunde SEPARATOR '')) AS sax_string_len
 FROM 
     SymbolischeDaten
