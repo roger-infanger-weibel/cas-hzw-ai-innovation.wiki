@@ -103,3 +103,7 @@ ORDER BY
 }
 ]
 ```
+
+## Erste Analyse
+
+https://docs.google.com/document/d/1giw6wydGdABdATCAylkz93jF0zI32LIuTYA78TmUvVM/edit?tab=t.0
