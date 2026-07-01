@@ -109,5 +109,13 @@ ORDER BY
 
 # Analyse 
 ## Gemini-Chat (grob)
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/d6efb535-64fc-4b8a-a918-ebcecbe3ef45" />
 
+Spannende Erkenntnisse aus der Grafik:
+* Der Berufsverkehr-Effekt: In allen Städten schnellen die Kurven ab 05:00 bzw. 06:00 Uhr morgens rasant in die Höhe, da die Pendler in die Städte strömen.
+* Mittagsspitze vs. Plateau: Während Zürich über den gesamten Mittag (11:00 bis 13:00 Uhr) das höchste relative Belegungsniveau erreicht, zeigen Bern und Luzern einen sehr synchronen Verlauf mit einem Peak am frühen Nachmittag (ca. 14:00 Uhr).
+* Basel als Frühaufsteher: Die Parkhäuser in Basel füllen sich morgens deutlich schneller als jene in Bern und Luzern, leeren sich dafür aber ab 13:00 Uhr auch wesentlich früher und konsequenter.
+* Nachtaktivität: Zürich behält auch nachts (22:00 bis 04:00 Uhr) das mit Abstand höchste relative Belegungsniveau im Vergleich zu den anderen Städten.
+
+Details:
 https://docs.google.com/document/d/1giw6wydGdABdATCAylkz93jF0zI32LIuTYA78TmUvVM/edit?tab=t.0
