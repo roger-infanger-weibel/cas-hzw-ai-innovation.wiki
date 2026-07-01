@@ -1,4 +1,6 @@
-# SQL Basis
+# Input
+
+## SQL View
 
 Eine View, welche mit folgenden SQL hinterlegt ist, liefert konsolidierte Daten pro Stunde.
 
@@ -33,6 +35,7 @@ SymbolischeDaten AS (
     -- Schritt 2: Prozentwerte in SAX-Symbole übersetzen
     SELECT 
         city,
+
         id,
         name,
         monat,
@@ -75,8 +78,8 @@ ORDER BY
     name;
 ```
 
-
-# CSV Sample Record
+# Output
+## CSV Sample Record
 ```CSV
 "city","id","name","monat","wochentag","datum","sax_string","sax_string_len"
 "basel","baselparkhausaeschen","Aeschen","6","0","2026-06-01","AAAAAABBBBBBBBBBAAAAAAAA","24"
@@ -86,7 +89,7 @@ ORDER BY
 "basel","baselparkhauscentralbahn","Centralbahn","6","0","2026-06-01","DDDAABBBBBCBBBBBBAAAADDD","24"
 ```
 
-# JSON Sample Records
+## JSON Sample Records
 
 ```JSON
 [
@@ -104,6 +107,7 @@ ORDER BY
 ]
 ```
 
-## Erste Analyse
+# Analyse 
+## Gemini-Chat (grob)
 
 https://docs.google.com/document/d/1giw6wydGdABdATCAylkz93jF0zI32LIuTYA78TmUvVM/edit?tab=t.0
