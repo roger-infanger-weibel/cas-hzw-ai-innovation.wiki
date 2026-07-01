@@ -1,3 +1,6 @@
+# SQL Basis
+
+Eine View, welche mit folgenden SQL hinterlegt ist, liefert konsolidierte Daten pro Stunde.
 
 ```sql
 WITH StuendlicheDaten AS (
@@ -72,3 +75,31 @@ ORDER BY
     name;
 ```
 
+
+# CSV Sample Record
+```CSV
+"city","id","name","monat","wochentag","datum","sax_string","sax_string_len"
+"basel","baselparkhausaeschen","Aeschen","6","0","2026-06-01","AAAAAABBBBBBBBBBAAAAAAAA","24"
+"basel","baselparkhausanfos","Anfos","6","0","2026-06-01","DDDDDABBCCCCCCCBBAAADDDD","24"
+"basel","baselparkhausbadbahnhof","Bad. Bahnhof","6","0","2026-06-01","CCCCCCCCCCCCCCCCCCCCCCCC","24"
+"basel","baselparkhausbahnhofsued","Bahnhof Süd","6","0","2026-06-01","AAAAABBDDBCCCBBBBBAAAAAA","24"
+"basel","baselparkhauscentralbahn","Centralbahn","6","0","2026-06-01","DDDAABBBBBCBBBBBBAAAADDD","24"
+```
+
+# JSON Sample Records
+
+```JSON
+[
+{"type":"header","version":"5.2.3","comment":"Export to JSON plugin for phpMyAdmin"},
+{"type":"database","name":"ph_fetch"},
+{"type":"table","name":"view_parkhaus_sax_strings","database":"ph_fetch","data":
+[
+{"city":"basel","id":"baselparkhausaeschen","name":"Aeschen","monat":"6","wochentag":"0","datum":"2026-06-01","sax_string":"AAAAAABBBBBBBBBBAAAAAAAA","sax_string_len":"24"},
+{"city":"basel","id":"baselparkhausanfos","name":"Anfos","monat":"6","wochentag":"0","datum":"2026-06-01","sax_string":"DDDDDABBCCCCCCCBBAAADDDD","sax_string_len":"24"},
+{"city":"basel","id":"baselparkhausbadbahnhof","name":"Bad. Bahnhof","monat":"6","wochentag":"0","datum":"2026-06-01","sax_string":"CCCCCCCCCCCCCCCCCCCCCCCC","sax_string_len":"24"},
+{"city":"zurich","id":"zuerichparkhauszueri11shopping","name":"Züri 11 Shopping","monat":"6","wochentag":"1","datum":"2026-06-30","sax_string":"DDDDDDDDDDDDDDDDDDDDDDDD","sax_string_len":"24"},
+{"city":"zurich","id":"zuerichparkhauszuerichhorn","name":"Zürichhorn","monat":"6","wochentag":"1","datum":"2026-06-30","sax_string":"CCCCDDDDDDDDDDDDDDDCCCCC","sax_string_len":"24"}
+]
+}
+]
+```
