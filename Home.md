@@ -5,6 +5,7 @@ Welcome my cas-hzw-ai-innovation wiki!
 
 | Topic | App| Description | PublicURL | CodeURL | 
 | --- | --- | --- | --- | --- | 
+| Parkhaus | [Belegungsprognose](https://aistudio.google.com/apps/c9717ed6-7241-4059-a818-3b9957f63911?showPreview=true&showAssistant=true) | Forecasting Parkhaus Slots | [Parkhaus-Belegung](https://parkhaus-belegungsprognose-1027643494096.europe-west2.run.app) | [Github-Repo](https://github.com/roger-infanger-weibel/Parkhaus-Belegungsprognose-AI-Studio-Google) |
 | Parkhaus | [Crawler Quality Monitoring](https://aistudio.google.com/apps/491abf10-3d26-4eac-a21f-d48894301d5b?showPreview=true&showAssistant=true) | Check Crawler Issues from Log Tables | [Crawler](https://parkhaus-data-crawler.ai.studio) | [Github-Repo](https://github.com/roger-infanger-weibel/GoogleAIStudio-ParkhausCrawlerQualityMonitoring) |
 | Billard | [Private Challenge](https://aistudio.google.com/u/1/apps/d25308f5-16c0-4db4-9ce1-a1ac55b77422?showPreview=true&showAssistant=true) | Scorecard | [Cup Tracker](https://erlencup-wanderpokal-tracker.ai.studio) | | 
 | WebPageTracker | [WebPage Change Tracking](https://aistudio.google.com/u/1/apps/8dd11c26-ffbb-4b9b-a4bf-355c2428ea39?showPreview=true&showAssistant=true&project=gen-lang-client-0086328514) | Used e.g. for HWZ Page Monitoring | [AdminPage](https://web-page-change-tracker.ai.studio) | - | 
