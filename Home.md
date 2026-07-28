@@ -4,7 +4,7 @@ Welcome my cas-hzw-ai-innovation wiki!
 https://github.com/roger-infanger-weibel/parkhaus-data-crawler
 
 | Topic | App| Description | CodeURL | 
-| --- | --- | --- | --- | --- | 
+| --- | --- | --- | --- | 
 | Parkhaus | Data Crawler | Get Weather, Event and Parking Data every 15 minutes | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/scanner) |
 | Parkhaus | Flask WebApp | Monitoring Page | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/flask) |
 
