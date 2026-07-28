@@ -1,14 +1,19 @@
 Welcome my cas-hzw-ai-innovation wiki!
 
 # Parkhaus Crawler
-https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/README.md
 
-Change Log:
+## Portal Pages
+Crawler Quality Dashboard: https://parkhaus-data-crawler.ai.studio/
+Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/README.md
+
+
+## Change Log
 - 202601: First setup of Crawler - hosted directly on Github (with Events) - created with Google Antigravity
 - 202606: Created new Google Studio AI Page - with more Features
 - 202607: Setup own Test-Database and own Crawler (Parking, Event,Weather) - MariaDB
 - 202607: Code changes to improve parsing data quality - Claude Opus 4.*
 
+## Solution 
 | Topic | App| Description | CodeURL | 
 | --- | --- | --- | --- | 
 | Parkhaus | [Data Crawler](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/scanner/README.md)  | Get Weather, Event and Parking Data every 15 minutes | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/scanner) |
