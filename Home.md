@@ -19,6 +19,10 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 | Parkhaus | [Data Crawler](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/scanner/README.md)  | Get Weather, Event and Parking Data every 15 minutes | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/scanner) |
 | Parkhaus | [Flask WebApp](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/flask/web_server.py) | Monitoring Page | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/flask) |
 
+<img alt="image" src="https://github.com/user-attachments/assets/1196ee86-c2f1-4366-92db-8a661a3ea6a7" />
+
+
+
 # Google AI Studio - Solutions
 
 | Topic | App| Description | PublicURL | CodeURL | 
