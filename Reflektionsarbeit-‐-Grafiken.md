@@ -9,16 +9,14 @@ Thematische Ordnung (Fundament, Rahmen, Prozess, Realisierung) mit chronologisch
 ```mermaid
 flowchart TB
     C(("Prädiktive Parkhaus-Lösung<br/>live seit Mai 2026"))
-    F["<b>FUNDAMENT</b><br/>⑥ AI &amp; Analytical Thinking<br/><i>4 Analytics-Arten · Datenstrategie · Data Literacy</i>"]
-    R["<b>RAHMEN</b><br/>① Innovationsmanagement im Führungsalltag<br/>③ AI Management<br/><i>Operating Model · Kultur · Ambidextrie</i>"]
-    P["<b>PROZESS</b><br/>⑦ AI Use Cases<br/>⑧ KI im Innovationsprozess<br/><i>Opportunity Framing · Design Thinking · Muster</i>"]
-    RE["<b>REALISIERUNG</b><br/>② IBM AI Developer Certificate<br/>⑤ KI-Projekte erfolgreich umsetzen<br/><i>Stakeholder · KPIs · Python &amp; LightGBM</i>"]
-    A["④ Agentic AI<br/><i>Ausblick / Vision</i>"]
+    F["<b>FUNDAMENT</b><br/>⑥ AI &amp; Analytical Thinking<br/>"]
+    R["<b>RAHMEN</b><br/>① Innovationsmanagement im Führungsalltag<br/>③ AI Management<br/>"]
+    P["<b>PROZESS</b><br/>⑦ AI Use Cases<br/>⑧ KI im Innovationsprozess"]
+    RE["<b>REALISIERUNG</b><br/>② IBM AI Dev Certificate<br/>⑤ KI-Projekte erfolgreich umsetzen<br/>④ Agentic AI<br/>"]
     F --> C
     R --> C
     P --> C
     RE --> C
-    A -.-> C
     classDef fund fill:#dbeafe,stroke:#2563eb,color:#1f2937
     classDef rahm fill:#ccfbf1,stroke:#0d9488,color:#1f2937
     classDef proz fill:#fef3c7,stroke:#d97706,color:#1f2937
@@ -30,7 +28,6 @@ flowchart TB
     class P proz
     class RE real
     class C zentr
-    class A aus
 ```
 
 > ①–⑧ = chronologische Reihenfolge der Besuche (Mai bis November 2026). Die thematische und die zeitliche Ordnung decken sich bewusst nicht.
