@@ -4,33 +4,65 @@
 
 ## Abbildung 1: Konzeptkarte der Learning Journey
 
-Thematische Ordnung (Fundament, Rahmen, Prozess, Realisierung) mit chronologischer Besuchsreihenfolge (①–⑧); das Projekt lief ab Mai 2026 durchgehend parallel.
-
 ```mermaid
 flowchart TB
-    C(("Prädiktive Parkhaus-Lösung<br/>live seit Mai 2026"))
-    F["<b>FUNDAMENT</b><br/>⑥ AI &amp; Analytical Thinking<br/>"]
-    R["<b>RAHMEN</b><br/>① Innovationsmanagement im Führungsalltag<br/>③ AI Management<br/>"]
-    P["<b>PROZESS</b><br/>⑦ AI Use Cases<br/>⑧ KI im Innovationsprozess"]
-    RE["<b>REALISIERUNG</b><br/>② IBM AI Dev Certificate<br/>⑤ KI-Projekte erfolgreich umsetzen<br/>④ Agentic AI<br/>"]
-    F --> C
-    R --> C
-    P --> C
-    RE --> C
-    classDef fund fill:#dbeafe,stroke:#2563eb,color:#1f2937
-    classDef rahm fill:#ccfbf1,stroke:#0d9488,color:#1f2937
-    classDef proz fill:#fef3c7,stroke:#d97706,color:#1f2937
-    classDef real fill:#ede9fe,stroke:#7c3aed,color:#1f2937
-    classDef zentr fill:#1e3a8a,stroke:#1e3a8a,color:#ffffff
-    classDef aus fill:#ffffff,stroke:#6b7280,color:#6b7280
-    class F fund
-    class R rahm
-    class P proz
-    class RE real
-    class C zentr
-```
+    subgraph F["<b>FUNDAMENT</b>"]
+        F1["⑥ AI &amp; Analytical Thinking<br/>"]
+    end
+    subgraph R["<b>RAHMEN</b>"]
+        R1["① Innovationsmanagement<br/>im Führungsalltag<br/>"]
+        R2["② AI Management<br/>"]
+    end
+    subgraph P["<b>PROZESS</b>"]
+        P1["⑦ AI Use Cases<br/>"]
+        P2["⑧ KI im Innovationsprozess<br/>"]
+    end
+    subgraph RE["<b>REALISIERUNG</b>"]
+        RE1["③ IBM AI Developer<br/>Professional Certificate<br/>"]
+        RE2["④ Agentic AI<br/>"]
+        RE3["⑤ KI-Projekte<br/>erfolgreich umsetzen<br/>"]
+    end
 
-> ①–⑧ = chronologische Reihenfolge der Besuche (Mai bis November 2026). Die thematische und die zeitliche Ordnung decken sich bewusst nicht.
+    C(("<b>Prädiktive<br/>Parkhaus-Lösung (PPL)</b><br/>"))
+
+    F <-- "Input ⇄ Anpassung" --> C
+    R <---> C
+    P <---> C
+    RE <-- "Input ⇄ Anpassung" --> C
+
+    subgraph Z["<b>ZEITACHSE 2026</b> — chronologische Besuchsreihenfolge ①–⑧"]
+        direction LR
+        Mai["<b>Mai</b><br/>①<br/>▶ PPL Flask"] --> Jun["Jun"] --> Jul["<b>Jul</b><br/>② ③<br/>▶ PPL ML"] --> Aug["Aug"] --> Sep["Sep"] --> Okt["<b>Okt</b><br/>④"] --> Nov["<b>Nov</b><br/>⑤ ⑥ ⑦ ⑧"]
+    end
+
+    C <-. "Lösung läuft durchgehend parallel,<br/>kontinuierliche Weiterentwicklung" .-> Z
+
+    classDef fundBox fill:#dbeafe,stroke:#2563eb,color:#1f2937
+    classDef rahmBox fill:#ccfbf1,stroke:#0d9488,color:#1f2937
+    classDef prozBox fill:#fef3c7,stroke:#d97706,color:#1f2937
+    classDef realBox fill:#ede9fe,stroke:#7c3aed,color:#1f2937
+    classDef fundKurs fill:#ffffff,stroke:#2563eb,color:#1f2937
+    classDef rahmKurs fill:#ffffff,stroke:#0d9488,color:#1f2937
+    classDef prozKurs fill:#ffffff,stroke:#d97706,color:#1f2937
+    classDef realKurs fill:#ffffff,stroke:#7c3aed,color:#1f2937
+    classDef zentr fill:#1e3a8a,stroke:#1e3a8a,color:#ffffff
+    classDef achse fill:#f9fafb,stroke:#6b7280,color:#1f2937
+    classDef monatAktiv fill:#1e3a8a,stroke:#1e3a8a,color:#ffffff
+    classDef monatLeer fill:#f3f4f6,stroke:#d1d5db,color:#9ca3af
+
+    class F fundBox
+    class R rahmBox
+    class P prozBox
+    class RE realBox
+    class F1 fundKurs
+    class R1,R2 rahmKurs
+    class P1,P2 prozKurs
+    class RE1,RE2,RE3 realKurs
+    class C zentr
+    class Z achse
+    class Mai,Jul,Okt,Nov monatAktiv
+    class Jun,Aug,Sep monatLeer
+```
 
 ---
 
