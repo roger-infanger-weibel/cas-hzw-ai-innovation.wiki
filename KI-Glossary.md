@@ -1,9 +1,7 @@
 Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstlichen Intelligenz, basierend auf den zur Verfügung stehenden Quellen. Die Tabelle ist in thematische Blöcke unterteilt, um die Übersichtlichkeit zu wahren. Diese Liste fasst die Kernbegriffe der ueber 350 Seiten Quellenmaterial kompakt zusammen. 
 *Erzeugt mit Notebook LM - 05.08.2026*
 
-### KI-Kompendium 
-
-#### 1. Grundlagen & Kernkonzepte
+## 1. Grundlagen & Kernkonzepte
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -18,7 +16,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Turing-Test** | **Turing Test** | Ein Test von 1950: Kann eine KI im Chat so tun, als sei sie ein Mensch?. | Historischer Masstab fuer Intelligenz. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [KI.NRW](https://www.ki.nrw/ki-schluesselbegriffe/) |
 | **Algorithmus** | **Algorithm** | Eine genaue Schritt-fuer-Schritt-Vorschrift zur Loesung einer Aufgabe. | Mathematische Basis jeder Software. | [KI.NRW](https://www.ki.nrw/ki-schluesselbegriffe/), [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
 
-#### 2. Technik, Architektur & Sprachverarbeitung (NLP)
+## 2. Technik, Architektur & Sprachverarbeitung (NLP)
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -41,7 +39,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Latent Space** | **Latent Space** | Hochdimensionaler Raum, in dem das Netz seine internen Konzepte speichert. | Geometrie der Semantik. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | **Flash Attention** | **Flash Attention** | Ein technischer Trick, der die Attention-Berechnung massiv beschleunigt. | Ermoeglicht riesige Kontextfenster. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 
-#### 3. Training, Anpassung & Daten
+## 3. Training, Anpassung & Daten
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -63,7 +61,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Scaling Laws** | **Scaling Laws** | Regel: Mehr Daten und Rechenkraft fuehren fast immer zu besserer KI. | Grund fuer enorme Investitionen. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | **Chinchilla-Optimum** | **Chinchilla Optimality** | Erkenntnis: Das optimale Verhaeltnis ist 20 Tokens pro Parameter. | Bestimmt effiziente Modellgroesse. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 
-#### 4. Prompting & Interaktion (Agenten & Protokolle)
+## 4. Prompting & Interaktion (Agenten & Protokolle)
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -79,7 +77,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Multimodalitaet** | **Multimodality** | Faehigkeit, verschiedene Datentypen (Bild, Text, Audio) gleichzeitig zu verarbeiten. | Eigenschaft moderner Modelle. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [Felicia Simon](https://www.youtube.com/watch?v=KI-Lernen) |
 | **Prompt Injection** | **Prompt Injection** | Angriff, bei dem Nutzer Sicherheitsregeln durch Tricks umgehen. | Sicherheitsrisiko bei LLMs. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [dno](https://digitaleneuordnung.de/blog/ki-begriffe) |
 
-#### 5. Computer Vision & Robotik
+## 5. Computer Vision & Robotik
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -94,7 +92,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Sim2Real** | **Sim2Real** | Faehigkeiten aus einer Computersimulation in die echte Welt uebertragen. | Ermoeglicht Millionen Uebungsstunden. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | **Moravec-Paradox** | **Moravec's Paradox** | Erkenntnis: Was fuer uns schwer ist (Schach), ist fuer KI leicht (und umgekehrt). | Erklaert langsame Robotik-Fortschritte. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 
-#### 6. Sicherheit, Ethik & Recht
+## 6. Sicherheit, Ethik & Recht
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -112,7 +110,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **C2PA** | **C2PA** | Technischer Standard fuer digitale Herkunftsnachweise in Bildern. | Kampf gegen Deepfakes. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | **Model Drift** | **Model Drift** | Leistungsabfall einer KI, wenn sich die Aussenwelt nach dem Training aendert. | Problem im laufenden Betrieb. | [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 
-#### 7. Industrie, Medizin & Spezifikationen
+## 7. Industrie, Medizin & Spezifikationen
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -124,7 +122,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **ACI** | **Ambient Clinical Intelligence** | KI, die Arzt-Patient-Gespraeche automatisch dokumentiert. | Anwendung in der Medizin. | [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 | **CDSS** | **Clinical Decision Support Systems** | Systeme, die Aerzten medizinische Empfehlungen geben. | Unterstuetzungssysteme. | [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 
-#### 8. Hardware & Kennzahlen
+## 8. Hardware & Kennzahlen
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
