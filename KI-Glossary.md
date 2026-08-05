@@ -3,6 +3,22 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 
 ## 1. Grundlagen & Kernkonzepte
 
+```mermaid
+graph TD
+    AI[Kuenstliche Intelligenz] --> ML[Maschinelles Lernen]
+    AI --> SKI[Symbolische KI / Regelbasiert]
+    ML --> DL[Tiefes Lernen / Deep Learning]
+    DL --> GenAI[Generative KI]
+    
+    AI -- Unterteilt in --> WeakAI[Schwache KI / ANI]
+    AI -- Ziel --> StrongAI[Starke KI / AGI]
+    StrongAI --> ASI[Superintelligenz]
+    ASI --> Singularity[Singularitaet]
+    
+    WeakAI --- Turing[Turing-Test]
+```
+**Quellen:** [Moterra](https://moterra.com/ai-map-simplified-understanding-ai-ml-dl-and-genai/), [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [Coursera](https://www.coursera.org/de-DE/articles/ai-vs-deep-learning-vs-machine-learning-beginners-guide), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025)
+
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Kuenstliche Intelligenz** | **Artificial Intelligence (AI)** | Computersysteme, die menschliche Faehigkeiten wie Sehen, Sprechen oder Entscheiden nachahmen. | Der umfassende Oberbegriff. | [Moterra](https://moterra.ai/blog/ai-map-simplified-understanding-ai-ml-dl-and-genai), [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
@@ -17,6 +33,23 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Algorithmus** | **Algorithm** | Eine genaue Schritt-fuer-Schritt-Vorschrift zur Loesung einer Aufgabe. | Mathematische Basis jeder Software. | [KI.NRW](https://www.ki.nrw/ki-schluesselbegriffe/), [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
 
 ## 2. Technik, Architektur & Sprachverarbeitung (NLP)
+
+```mermaid
+graph LR
+    NLP[Sprachverarbeitung] --> LLM[Large Language Models]
+    LLM --> Trans[Transformer-Architektur]
+    Trans --> Att[Attention-Mechanismus]
+    
+    Data[Text-Input] --> Tok[Tokenisierung]
+    Tok --> Emb[Embeddings / Vektoren]
+    Emb --> VDB[Vektor-Datenbank]
+    
+    VDB --> RAG[RAG / Retrieval-Augmented Generation]
+    RAG -- Verhindert --> Hallu[Halluzinationen]
+    
+    Trans --> MoE[MoE / Mixture of Experts]
+    MoE -- Erhoeht --> Eff[Effizienz]
+```
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -41,6 +74,24 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 
 ## 3. Training, Anpassung & Daten
 
+```mermaid
+graph TD
+    Data[Big Data / Trainingsdaten] --> Pre[Pre-Training]
+    Pre --> FM[Foundation Model / Basismodell]
+    
+    FM --> Fine[Fine-Tuning / Feinabstimmung]
+    Fine --> SFT[Supervised Fine-Tuning]
+    Fine --> LoRA[LoRA / QLoRA]
+    
+    FM --> Align[Alignment / RLHF & DPO]
+    Align --> Asst[KI-Assistent]
+    
+    Train[Training] --> Over[Vermeidung von Overfitting]
+    Train --> Epoch[Messung in Epochen]
+```
+**Quellen:** [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/), [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf)
+
+
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Pre-Training** | **Pre-training** | Die „Schulzeit“: Training auf Billionen von Texten fuer Weltwissen. | Erzeugt ein Foundation Model. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
@@ -63,6 +114,22 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 
 ## 4. Prompting & Interaktion (Agenten & Protokolle)
 
+```mermaid
+graph TD
+    User[Nutzer] --> Prompt[Eingabeaufforderung / Prompt]
+    Prompt --> PE[Prompt Engineering]
+    
+    PE --> Tech[Techniken: Zero-Shot / Few-Shot / CoT]
+    
+    Agent[AI Agent / KI-Agent] --> Task[Aufgabenerledigung]
+    Agent --> Tools[Tool Use / Function Calling]
+    Agent --> MCP[Model Context Protocol]
+    
+    Reason[Reasoning Modelle] --> Think[Schrittweises Denken]
+```
+**Quellen:** [Digital Neuordnung](https://digitaleneuordnung.de/blog/ki-begriffe), [Felicia Simon](https://www.youtube.com/watch?v=KI-Lernen), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025)
+
+
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Eingabeaufforderung** | **Prompt** | Die Anweisung oder Frage, die ein Mensch der KI gibt. | Schnittstelle zum Nutzer. | [dno](https://digitaleneuordnung.de/blog/ki-begriffe), [Felicia Simon](https://www.youtube.com/watch?v=KI-Lernen) |
@@ -79,6 +146,22 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 
 ## 5. Computer Vision & Robotik
 
+```mermaid
+graph LR
+    CV[Computer Vision] --> Obj[Objekterkennung]
+    CV --> Diff[Diffusionsmodelle / Bildgenerierung]
+    
+    Robot[Robotik] --> Hum[Humanoide Roboter]
+    Hum --> VLA[VLA-Modell / Vision-Language-Action]
+    
+    Lernen[Lernen] --> Imit[Imitation Learning]
+    Lernen --> S2R[Sim2Real]
+    
+    Mech[Mechanik] --> Akt[Aktuatoren / Muskeln]
+    Mech --> Prop[Propriozeption / Koerpergefuehl]
+```
+**Quellen:** [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [Digital Neuordnung](https://digitaleneuordnung.de/blog/ki-begriffe), [Canada.ca](https://our-languages.canada.ca/en/artificial-intelligence-terminology-concept-map-eng)
+
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Computer Vision** | **Computer Vision** | Die Faehigkeit von Computern, Bilder/Videos zu „sehen“ und zu verstehen. | Genutzt fuer autonomes Fahren. | [KI.NRW](https://www.ki.nrw/ki-schluesselbegriffe/), [dno](https://digitaleneuordnung.de/blog/ki-begriffe) |
@@ -93,6 +176,23 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **Moravec-Paradox** | **Moravec's Paradox** | Erkenntnis: Was fuer uns schwer ist (Schach), ist fuer KI leicht (und umgekehrt). | Erklaert langsame Robotik-Fortschritte. | [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 
 ## 6. Sicherheit, Ethik & Recht
+
+```mermaid
+graph TD
+    Law[EU AI Act] --> Risk[Risikoklassen / Kritikalitaet]
+    
+    Safety[KI-Sicherheit] --> Align[Alignment / Werte-Anpassung]
+    Safety --> Guard[Guardrails / Schutzschichten]
+    Safety --> Red[Red Teaming / Stresstests]
+    Safety --> HitL[Human-in-the-Loop]
+    
+    Ethics[Ethik] --> Trans[Transparenz & Erklaerbare KI]
+    Ethics --> Bias[Vermeidung von Bias]
+    
+    Media[Medien] --> C2PA[Herkunftsnachweise]
+    Media --> DF[Abwehr von Deepfakes]
+```
+**Quellen:** [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/), [KI.NRW](https://www.ki.nrw/ki-schluesselbegriffe/)
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -112,6 +212,20 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 
 ## 7. Industrie, Medizin & Spezifikationen
 
+```mermaid
+graph TD
+    I40[Industrie 4.0] --> DZ[Digitaler Zwilling]
+    
+    Norm[SMART Standards] --> Machine[Maschinenlesbarkeit]
+    
+    Ont[Ontologien] --> KG[Knowledge Graphs]
+    KG --> Triple[Semantische Tripel]
+    
+    Med[KI in der Medizin] --> ACI[Ambient Clinical Intelligence]
+    Med --> CDSS[Entscheidungshilfe]
+```
+**Quellen:** [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/)
+
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Industrie 4.0** | **Industry 4.0** | Vernetzung der Produktion durch KI und Internet der Dinge (IoT). | Rahmen fuer industrielle KI. | [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
@@ -123,6 +237,21 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 | **CDSS** | **Clinical Decision Support Systems** | Systeme, die Aerzten medizinische Empfehlungen geben. | Unterstuetzungssysteme. | [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 
 ## 8. Hardware & Kennzahlen
+
+```mermaid
+graph LR
+    HW[Hardware] --> GPU[Grafikkarten / GPUs]
+    HW --> Compute[Rechenleistung]
+    
+    Model[Modell-Groesse] --> Param[Parameter]
+    Model --> Scaling[Scaling Laws]
+    
+    Opt[Optimierung] --> Chin[Chinchilla-Optimum]
+    
+    Eval[Bewertung] --> Perp[Perplexity / Vorhersageguete]
+    Eval --> Soft[Softmax / Wahrscheinlichkeiten]
+```
+**Quellen:** [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf)
 
 | Begriff (DE) | Term (EN) | Einfache Erklaerung | Zusammenhang | Quelle (URL) |
 | :--- | :--- | :--- | :--- | :--- |
