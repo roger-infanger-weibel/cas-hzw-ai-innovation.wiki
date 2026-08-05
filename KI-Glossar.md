@@ -298,7 +298,7 @@ Diese Diagramme zeigen die technischen Datenfluesse, mathematischen Abhaengigkei
 
 **Erzeugt mit Notebook LM, 05.08.2026**
 
-## 1. Die technische Pipeline (Vom Token zur Inferenz)
+## Die technische Pipeline (Vom Token zur Inferenz)
 Dieses Diagramm visualisiert den "Forward Pass" innerhalb eines Transformers unter Beruecksichtigung von Optimierungen wie **Flash Attention** und **MoE**.
 
 ```mermaid
@@ -337,7 +337,7 @@ graph LR
 
 ---
 
-## 2. Der Modell-Lebenszyklus (Training, Alignment & Optimierung)
+## Der Modell-Lebenszyklus (Training, Alignment & Optimierung)
 Visualisierung der Evolution eines Modells von den Rohdaten bis zum spezialisierten, ausgerichteten (aligned) Assistenten unter Einsatz von **LoRA** und **DPO**.
 
 ```mermaid
@@ -370,7 +370,61 @@ graph TD
 
 ---
 
-## 3. Agentic AI & Reasoning (Loop-Architektur)
+## Risiko- & Compliance-Framework (EU AI Act & NIST)
+Ein hierarchisches Modell zur Einordnung von Systemen nach **Kritikalitaet** und notwendigen Schutzschichten (**Guardrails**).
+
+```mermaid
+graph TD
+    subgraph "EU AI Act Risikoklassen"
+        Unacceptable[Unvertretbar / Verboten]
+        High[Hoch / Zertifizierungspflicht]
+        Limited[Begrenzt / Transparenzpflicht]
+        Minimal[Gering / Keine Auflagen]
+    end
+    
+    subgraph "Sicherheits-Stack (Pro)"
+        InGuard[Input Guardrails / Prompt Injection Defense]
+        Red[Red Teaming / Vulnerability Probing]
+        HitL[Human-in-the-Loop / Validierung]
+        OutGuard[Output Guardrails / PII-Filter]
+    end
+    
+    User[User] --> InGuard
+    InGuard --> LLM[Modell / Inferenz]
+    LLM --> Red
+    Red --> HitL
+    HitL --> OutGuard
+    OutGuard --> SafeOutput[Sicheres Ergebnis]
+    
+    High --- HitL
+    Limited --- OutGuard
+```
+**Quellen:** [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) [6.1, 4.13, 6.6, 6.9, 619]
+
+## EU AI Act: Die vier Risikoklassen
+Dieses Diagramm visualisiert die regulatorischen Stufen des EU AI Act.
+
+```mermaid
+graph TD
+    A[<b>Inakzeptables Risiko</b><br/>VERBOTEN] -->|z.B. Social Scoring| B(Hohe Hürden)
+    style A fill:#ff4d4d,stroke:#333,stroke-width:2px
+    
+    C[<b>Hohes Risiko</b><br/>STRENGE AUFLAGEN] -->|z.B. HR-Scoring, Infrastruktur| D(Konformitätsprüfung)
+    style C fill:#ffa500,stroke:#333,stroke-width:2px
+    
+    E[<b>Begrenztes Risiko</b><br/>TRANSPARENZ] -->|z.B. Chatbots, Deepfakes| F(Kennzeichnungspflicht)
+    style E fill:#ffff00,stroke:#333,stroke-width:2px
+    
+    G[<b>Minimales Risiko</b><br/>FREIWILLIG] -->|z.B. Spam-Filter, Spiele| H(Keine Auflagen)
+    style G fill:#90ee90,stroke:#333,stroke-width:2px
+```
+
+## Funktionsweise proaktiver KI-Agenten
+Diese Infografik verdeutlicht den Sprung vom reaktiven Chatbot zum proaktiven Agenten. Sie stellt den sogenannten Agent Loop dar: Ein Mensch gibt ein Ziel vor, woraufhin der Agent eigenständig plant, externe Werkzeuge (wie APIs oder Web-Suche) nutzt und seine Handlungen in einer Schleife aus Beobachten, Denken und Handeln kontinuierlich bewertet, bis das Ziel erreicht ist
+
+<img alt="image" src="https://github.com/user-attachments/assets/ab0a91e6-e987-402f-9ddc-af1518ed29bc" />
+
+## Agentic AI & Reasoning (Loop-Architektur)
 Dieses Diagramm zeigt, wie **Reasoning-Modelle** (wie o1) externe Protokolle (**MCP**) und Werkzeuge (**Function Calling**) nutzen, um autonom zu handeln.
 
 ```mermaid
@@ -410,7 +464,7 @@ graph TD
 
 ---
 
-## 4. Advanced RAG & Wissensmodellierung
+## Advanced RAG & Wissensmodellierung
 Die Verbindung von unstrukturierten Daten (Chunks) mit strukturierten Normen (**SMART Standards**) und **Knowledge Graphs**.
 
 ```mermaid
@@ -438,67 +492,12 @@ graph LR
 
 ---
 
-## 5. Risiko- & Compliance-Framework (EU AI Act & NIST)
-Ein hierarchisches Modell zur Einordnung von Systemen nach **Kritikalitaet** und notwendigen Schutzschichten (**Guardrails**).
-
-```mermaid
-graph TD
-    subgraph "EU AI Act Risikoklassen"
-        Unacceptable[Unvertretbar / Verboten]
-        High[Hoch / Zertifizierungspflicht]
-        Limited[Begrenzt / Transparenzpflicht]
-        Minimal[Gering / Keine Auflagen]
-    end
-    
-    subgraph "Sicherheits-Stack (Pro)"
-        InGuard[Input Guardrails / Prompt Injection Defense]
-        Red[Red Teaming / Vulnerability Probing]
-        HitL[Human-in-the-Loop / Validierung]
-        OutGuard[Output Guardrails / PII-Filter]
-    end
-    
-    User[User] --> InGuard
-    InGuard --> LLM[Modell / Inferenz]
-    LLM --> Red
-    Red --> HitL
-    HitL --> OutGuard
-    OutGuard --> SafeOutput[Sicheres Ergebnis]
-    
-    High --- HitL
-    Limited --- OutGuard
-```
-**Quellen:** [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) [6.1, 4.13, 6.6, 6.9, 619]
-
-## Funktionsweise proaktiver KI-Agenten
-Diese Infografik verdeutlicht den Sprung vom reaktiven Chatbot zum proaktiven Agenten. Sie stellt den sogenannten Agent Loop dar: Ein Mensch gibt ein Ziel vor, woraufhin der Agent eigenständig plant, externe Werkzeuge (wie APIs oder Web-Suche) nutzt und seine Handlungen in einer Schleife aus Beobachten, Denken und Handeln kontinuierlich bewertet, bis das Ziel erreicht ist
-
-<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/ab0a91e6-e987-402f-9ddc-af1518ed29bc" />
-
-
 ## RAG: Das "Open-Book"-Prinzip
 Die Grafik zeigt den dreistufigen Prozess, bei dem eine KI nicht nur aus ihrem Gedächtnis antwortet ("Closed-Book"), sondern wie ein Detektiv in einer externen Wissensbasis (z. B. Vektordatenbank) nachschlägt ("Open-Book")
 
-<img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/25099eaf-39f1-4d1b-a984-32a69ecaa784" />
+<img alt="image" src="https://github.com/user-attachments/assets/25099eaf-39f1-4d1b-a984-32a69ecaa784" />
 
-### EU AI Act: Die vier Risikoklassen
-Dieses Diagramm visualisiert die regulatorischen Stufen des EU AI Act.
-
-```mermaid
-graph TD
-    A[<b>Inakzeptables Risiko</b><br/>VERBOTEN] -->|z.B. Social Scoring| B(Hohe Hürden)
-    style A fill:#ff4d4d,stroke:#333,stroke-width:2px
-    
-    C[<b>Hohes Risiko</b><br/>STRENGE AUFLAGEN] -->|z.B. HR-Scoring, Infrastruktur| D(Konformitätsprüfung)
-    style C fill:#ffa500,stroke:#333,stroke-width:2px
-    
-    E[<b>Begrenztes Risiko</b><br/>TRANSPARENZ] -->|z.B. Chatbots, Deepfakes| F(Kennzeichnungspflicht)
-    style E fill:#ffff00,stroke:#333,stroke-width:2px
-    
-    G[<b>Minimales Risiko</b><br/>FREIWILLIG] -->|z.B. Spam-Filter, Spiele| H(Keine Auflagen)
-    style G fill:#90ee90,stroke:#333,stroke-width:2px
-```
-
-### Vergleich: Fine-tuning vs. RAG
+## Vergleich: Fine-tuning vs. RAG
 Dieses Diagramm zeigt den Unterschied zwischen dem Ändern des "Gehirns" (Gewichte) und dem Nutzen eines "Spickzettels" (Kontext).
 
 ```mermaid
@@ -516,7 +515,7 @@ graph LR
     end
 ```
 
-### AI Bill of Materials (AI BoM)
+## AI Bill of Materials (AI BoM)
 Visualisierung der KI-Bestandteile für Transparenz und Governance.
 
 ```mermaid
@@ -536,7 +535,7 @@ mindmap
       Guardrails
 ```
 
-### Chain of Thought (Gedankenkette)
+## Chain of Thought (Gedankenkette)
 Stellt den schrittweisen Denkprozess dar, der die Genauigkeit bei komplexen Aufgaben erhöht.
 
 ```mermaid
@@ -551,7 +550,7 @@ flowchart LR
     style S3 fill:#f9f,stroke:#333
 ```
 
-### Die Wissenspyramide (DIKW)
+## Die Wissenspyramide (DIKW)
 Visualisiert den Weg von Rohdaten zu strategischen KI-Handlungen.
 
 ```mermaid
@@ -566,7 +565,7 @@ graph TD
     style D fill:#F4FF81
 ```
 
-### Vibe Coding vs. Traditionelles Coden
+## Vibe Coding vs. Traditionelles Coden
 Ein Vergleich des iterativen, KI-gestützten Flows gegenüber der klassischen Softwareentwicklung.
 
 ```mermaid
