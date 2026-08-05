@@ -470,11 +470,120 @@ graph TD
 **Quellen:** [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) [6.1, 4.13, 6.6, 6.9, 619]
 
 ## Funktionsweise proaktiver KI-Agenten
+Diese Infografik verdeutlicht den Sprung vom reaktiven Chatbot zum proaktiven Agenten. Sie stellt den sogenannten Agent Loop dar: Ein Mensch gibt ein Ziel vor, woraufhin der Agent eigenständig plant, externe Werkzeuge (wie APIs oder Web-Suche) nutzt und seine Handlungen in einer Schleife aus Beobachten, Denken und Handeln kontinuierlich bewertet, bis das Ziel erreicht ist
 
 <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/ab0a91e6-e987-402f-9ddc-af1518ed29bc" />
 
 
 ## RAG: Das "Open-Book"-Prinzip
+Die Grafik zeigt den dreistufigen Prozess, bei dem eine KI nicht nur aus ihrem Gedächtnis antwortet ("Closed-Book"), sondern wie ein Detektiv in einer externen Wissensbasis (z. B. Vektordatenbank) nachschlägt ("Open-Book")
 
 <img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/25099eaf-39f1-4d1b-a984-32a69ecaa784" />
 
+### EU AI Act: Die vier Risikoklassen
+Dieses Diagramm visualisiert die regulatorischen Stufen des EU AI Act.
+
+```mermaid
+graph TD
+    A[<b>Inakzeptables Risiko</b><br/>VERBOTEN] -->|z.B. Social Scoring| B(Hohe Hürden)
+    style A fill:#ff4d4d,stroke:#333,stroke-width:2px
+    
+    C[<b>Hohes Risiko</b><br/>STRENGE AUFLAGEN] -->|z.B. HR-Scoring, Infrastruktur| D(Konformitätsprüfung)
+    style C fill:#ffa500,stroke:#333,stroke-width:2px
+    
+    E[<b>Begrenztes Risiko</b><br/>TRANSPARENZ] -->|z.B. Chatbots, Deepfakes| F(Kennzeichnungspflicht)
+    style E fill:#ffff00,stroke:#333,stroke-width:2px
+    
+    G[<b>Minimales Risiko</b><br/>FREIWILLIG] -->|z.B. Spam-Filter, Spiele| H(Keine Auflagen)
+    style G fill:#90ee90,stroke:#333,stroke-width:2px
+```
+
+### Vergleich: Fine-tuning vs. RAG
+Dieses Diagramm zeigt den Unterschied zwischen dem Ändern des "Gehirns" (Gewichte) und dem Nutzen eines "Spickzettels" (Kontext).
+
+```mermaid
+graph LR
+    subgraph "Fine-tuning (Gehirn-OP)"
+    A[Trainingsdaten] --> B(Modell-Update)
+    B --> C{Wissen fest verankert}
+    end
+
+    subgraph "RAG (Spickzettel)"
+    D[Nutzerfrage] --> E{Retrieval}
+    E -->|suche in| F[(Wissensdatenbank)]
+    F --> G[Kontext an LLM]
+    G --> H{Antwort auf Faktenbasis}
+    end
+```
+
+### AI Bill of Materials (AI BoM)
+Visualisierung der KI-Bestandteile für Transparenz und Governance.
+
+```mermaid
+mindmap
+  root((<b>AI BoM</b>))
+    Basis-Modell
+      Llama 3
+      GPT-4
+    Trainingsdaten
+      Unternehmens-Wiki
+      Kunden-Historie
+    Frameworks
+      LangChain
+      PyTorch
+    Sicherheit
+      Red Teaming
+      Guardrails
+```
+
+### Chain of Thought (Gedankenkette)
+Stellt den schrittweisen Denkprozess dar, der die Genauigkeit bei komplexen Aufgaben erhöht.
+
+```mermaid
+flowchart LR
+    Q[Komplexe Aufgabe] --> S1[Schritt 1: Analyse]
+    S1 --> S2[Schritt 2: Logische Kette]
+    S2 --> S3[Schritt 3: Zwischenfazit]
+    S3 --> A[Präzise Antwort]
+    
+    style S1 fill:#f9f,stroke:#333
+    style S2 fill:#f9f,stroke:#333
+    style S3 fill:#f9f,stroke:#333
+```
+
+### Die Wissenspyramide (DIKW)
+Visualisiert den Weg von Rohdaten zu strategischen KI-Handlungen.
+
+```mermaid
+graph TD
+    W[<b>Handeln / Weisheit</b><br/>KI optimiert Prozesse] --- K[<b>Wissen</b><br/>Vernetzung im Wissensgraph]
+    K --- I[<b>Information</b><br/>Strukturierte Daten]
+    I --- D[<b>Daten</b><br/>Rohfakten / Zahlen]
+    
+    style W fill:#4CAF50,color:white
+    style K fill:#8BC34A
+    style I fill:#CDDC39
+    style D fill:#F4FF81
+```
+
+### Vibe Coding vs. Traditionelles Coden
+Ein Vergleich des iterativen, KI-gestützten Flows gegenüber der klassischen Softwareentwicklung.
+
+```mermaid
+graph LR
+    subgraph "Traditionell"
+    A[Planung] --> B[Design]
+    B --> C[Manuelles Coding]
+    C --> D[Testen]
+    end
+
+    subgraph "Vibe Coding (KI-Flow)"
+    E[Absicht beschreiben] --> F[KI generiert Code]
+    F --> G[Prompt-Tuning]
+    G --> E
+    G --> H[Deployment]
+    end
+    
+    style F fill:#e1f5fe,stroke:#01579b
+    style G fill:#e1f5fe,stroke:#01579b
+```
