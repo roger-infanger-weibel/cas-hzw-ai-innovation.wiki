@@ -10,32 +10,28 @@ flowchart TB
         F1["⑥ AI &amp; Analytical Thinking<br/>"]
     end
     subgraph R["<b>RAHMEN</b>"]
-        R1["① Innovationsmanagement<br/>im Führungsalltag<br/>"]
-        R2["② AI Management<br/>"]
+        R1["① Innovationsmanagement<br/>im Führungsalltag<br/>② AI Management<br/>"]
     end
     subgraph P["<b>PROZESS</b>"]
-        P1["⑦ AI Use Cases<br/>"]
-        P2["⑧ KI im Innovationsprozess<br/>"]
+        P1["⑦ AI Use Cases<br/>⑧ KI im Innovationsprozess<br/>"]
     end
     subgraph RE["<b>REALISIERUNG</b>"]
-        RE1["③ IBM AI Developer<br/>Professional Certificate<br/>"]
-        RE2["④ Agentic AI<br/>"]
-        RE3["⑤ KI-Projekte<br/>erfolgreich umsetzen<br/>"]
+        RE1["③ IBM AI Developer<br/>Professional Certificate<br/>④ Agentic AI<br/>⑤ KI-Projekte<br/>erfolgreich umsetzen<br/>"]
     end
 
     C(("<b>Prädiktive<br/>Parkhaus-Lösung (PPL)</b><br/>"))
 
-    F <-- "Input ⇄ Anpassung" --> C
+    F <---> C
     R <---> C
     P <---> C
-    RE <-- "Input ⇄ Anpassung" --> C
+    RE <---> C
 
     subgraph Z["<b>ZEITACHSE 2026</b> — chronologische Besuchsreihenfolge ①–⑧"]
         direction LR
         Mai["<b>Mai</b><br/>①<br/>▶ PPL Flask"] --> Jun["Jun"] --> Jul["<b>Jul</b><br/>② ③<br/>▶ PPL ML"] --> Aug["Aug"] --> Sep["Sep"] --> Okt["<b>Okt</b><br/>④"] --> Nov["<b>Nov</b><br/>⑤ ⑥ ⑦ ⑧"]
     end
 
-    C <-. "Lösung läuft durchgehend parallel,<br/>kontinuierliche Weiterentwicklung" .-> Z
+    C <---> Z
 
     classDef fundBox fill:#dbeafe,stroke:#2563eb,color:#1f2937
     classDef rahmBox fill:#ccfbf1,stroke:#0d9488,color:#1f2937
@@ -55,9 +51,9 @@ flowchart TB
     class P prozBox
     class RE realBox
     class F1 fundKurs
-    class R1,R2 rahmKurs
-    class P1,P2 prozKurs
-    class RE1,RE2,RE3 realKurs
+    class R1 rahmKurs
+    class P1 prozKurs
+    class RE1 realKurs
     class C zentr
     class Z achse
     class Mai,Jul,Okt,Nov monatAktiv
