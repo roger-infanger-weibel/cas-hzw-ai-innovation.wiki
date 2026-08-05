@@ -469,3 +469,12 @@ graph TD
 ```
 **Quellen:** [DIN](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf), [webconsulting](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [SwissMed AI](https://mdai.ch/blog/von-llm-bis-halluzination/) [6.1, 4.13, 6.6, 6.9, 619]
 
+## Funktionsweise proaktiver KI-Agenten
+
+<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/ab0a91e6-e987-402f-9ddc-af1518ed29bc" />
+
+
+## RAG: Das "Open-Book"-Prinzip
+
+<img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/25099eaf-39f1-4d1b-a984-32a69ecaa784" />
+
