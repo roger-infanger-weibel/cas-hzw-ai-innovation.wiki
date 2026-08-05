@@ -2,6 +2,7 @@ Dies ist eine umfassende Liste von wichtigen Begriffen aus der Welt der Künstli
 *Erzeugt mit Notebook LM - 05.08.2026*
 
 # Begriffe und Kontextübersichten
+
 ## 1. Grundlagen & Kernkonzepte
 
 ```mermaid
@@ -262,12 +263,13 @@ graph LR
 | **Big Data** | **Big Data** | Riesige Datenmengen, zu komplex fuer normale Programme. | Treibstoff fuer KI-Training. | [KI.NRW](https://www.ki.nrw/ki-schluesselbegriffe/), [Coursera](https://www.coursera.org/de-DE/articles/ai-vs-deep-learning-vs-machine-learning-beginners-guide) |
 
 
-## Visuelle Übersichtsbilder
+# Visuelle Übersichtsbilder
+
 Diese Diagramme zeigen die technischen Datenfluesse, mathematischen Abhaengigkeiten und die Architektur moderner KI-Systeme (LLMs, RAG und Agenten), wie sie in den Quellen beschrieben werden.
 
 **Erzeugt mit Notebook LM, 05.08.2026**
 
-### 1. Die technische Pipeline (Vom Token zur Inferenz)
+## 1. Die technische Pipeline (Vom Token zur Inferenz)
 Dieses Diagramm visualisiert den "Forward Pass" innerhalb eines Transformers unter Beruecksichtigung von Optimierungen wie **Flash Attention** und **MoE**.
 
 ```mermaid
@@ -306,7 +308,7 @@ graph LR
 
 ---
 
-### 2. Der Modell-Lebenszyklus (Training, Alignment & Optimierung)
+## 2. Der Modell-Lebenszyklus (Training, Alignment & Optimierung)
 Visualisierung der Evolution eines Modells von den Rohdaten bis zum spezialisierten, ausgerichteten (aligned) Assistenten unter Einsatz von **LoRA** und **DPO**.
 
 ```mermaid
@@ -339,7 +341,7 @@ graph TD
 
 ---
 
-### 3. Agentic AI & Reasoning (Loop-Architektur)
+## 3. Agentic AI & Reasoning (Loop-Architektur)
 Dieses Diagramm zeigt, wie **Reasoning-Modelle** (wie o1) externe Protokolle (**MCP**) und Werkzeuge (**Function Calling**) nutzen, um autonom zu handeln.
 
 ```mermaid
@@ -379,7 +381,7 @@ graph TD
 
 ---
 
-### 4. Advanced RAG & Wissensmodellierung
+## 4. Advanced RAG & Wissensmodellierung
 Die Verbindung von unstrukturierten Daten (Chunks) mit strukturierten Normen (**SMART Standards**) und **Knowledge Graphs**.
 
 ```mermaid
@@ -407,7 +409,7 @@ graph LR
 
 ---
 
-### 5. Risiko- & Compliance-Framework (EU AI Act & NIST)
+## 5. Risiko- & Compliance-Framework (EU AI Act & NIST)
 Ein hierarchisches Modell zur Einordnung von Systemen nach **Kritikalitaet** und notwendigen Schutzschichten (**Guardrails**).
 
 ```mermaid
