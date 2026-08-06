@@ -130,3 +130,83 @@ antwort = runner.until_done()
 ---
 
 **Meine Empfehlung, wenn du nur eine Sache machst:** Bei der Prognose die Bias-Korrektur pro Parkhaus (½ Tag, sofort messbar). Beim Chat zuerst eine Stunde `ai_chat_log` auswerten — das sagt dir, ob sich der LLM überhaupt lohnt.
+
+
+
+# Plan: 4 Prognose-Verbesserungen umsetzen
+
+## Context
+Die ML-Prognose hat vier bekannte Schwächen: (1) systematische Abweichungen pro Parkhaus, (2) fehlende Feiertags-/Ferien-Features (Code existiert in `kalender.py`, wird aber nie aufgerufen), (3) nur Punktprognosen statt Voll-Wahrscheinlichkeit, (4) erfundene statt echte Events. Der User will alle vier umsetzen, mit Feiertagen/Ferien in der Datenbank statt in Dateien.
+
+## 1. Bias-Korrektur pro Parkhaus
+
+**Was:** Nach der ML-Prognose den mittleren Bias der letzten 14 Tage abziehen.
+
+**Dateien:**
+- `core/data_access.py` — neue Funktion `bias_lookup(env, model_type="ml")` die `ai_accuracy_daily` abfragt (Spalte `bias_free` existiert schon), gefiltert auf letzte 14 Tage, min. 50 Auswertungen
+- `forecast/predict.py` — nach Zeile ~124 (wo `free` berechnet wird): `free = free - bias` falls Bias-Daten vorhanden
+
+**Logik:**
+```python
+# In predict.py, vor dem Append der insert_rows:
+bias = bias_lookup.get((row["city"], row["pls_id"], h), 0)
+free = max(0, min(total, free - round(bias)))
+```
+
+## 2. Feiertage/Schulferien als DB-Features
+
+**Was:** Die bestehende `kalender.py` nutzt hardcodierte Daten und JSON-Dateien. Der User will alles in der DB. Zwei neue Tabellen + `kalender.py` anpassen, `build_horizon_frame` um den Aufruf ergänzen.
+
+**Neue DB-Tabellen** (in `schema.sql`):
+- `ai_feiertage` — `(datum DATE, kanton VARCHAR(4), name VARCHAR(100), PRIMARY KEY (datum, kanton))`
+- `ai_schulferien` — `(kanton VARCHAR(4), jahr SMALLINT, von DATE, bis DATE, bezeichnung VARCHAR(64), PRIMARY KEY (kanton, jahr, von))`
+
+**Dateien:**
+- `schema.sql` — zwei CREATE TABLE Statements
+- `core/kalender.py` — `feiertage()` und `schulferien()` lesen aus DB (Fallback auf bisherige Berechnung falls DB leer). Neue Funktion `sync_kalender_to_db(env)` die die berechneten Werte in die DB schreibt (idempotent, einmalig aufrufbar).
+- `forecast/features.py` — in `build_horizon_frame()` nach den Kalender-Features (Zeile ~163) den Aufruf `kalender.kalender_spalten(df["city"], df["target_slot"])` einfügen und die 3 Spalten zuweisen
+
+**Wichtig:** `kalender_spalten()` existiert bereits und liefert genau die 3 Spalten `is_holiday`, `is_bridge_day`, `is_school_holiday`. Es fehlt nur der Aufruf in `build_horizon_frame`.
+
+## 3. "Wird es voll?" — Quantil-Modell + Voll-Klassifikator
+
+**Was:** Zusätzlich zum Punktmodell (a) ein Quantil-Modell (α=0.2, pessimistisch) und (b) einen Binär-Klassifikator "voll" (free < 5).
+
+**Dateien:**
+- `forecast/ml_model.py` — neue Klasse `QuantileModel` (LGBMRegressor mit `objective='quantile', alpha=0.2`) und `FullClassifier` (LGBMClassifier mit `objective='binary'`, target = `free < 5`)
+- `forecast/train.py` — nach dem normalen ML-Training: Quantil-Modell und Klassifikator trainieren, als eigene `model_type` (`'ml_q20'`, `'ml_full'`) in `ai_model_runs` speichern
+- `forecast/predict.py` — Quantil- und Klassifikator-Prognosen schreiben. Braucht neue Spalten in `ai_predictions`
+- `schema.sql` — `ai_predictions` erweitern: `predicted_free_q20 INT NULL`, `predicted_full_prob DECIMAL(5,4) NULL`
+- `api/` Routen — die neuen Werte im API-Response mitgeben
+
+## 4. Echte Events statt erfundene
+
+**Was:** Die `local_events`-Tabelle enthält heute erfundene Fr–So-Termine. Ersetzen durch echte Eventdaten. Das ist primär Datenbeschaffung — der Code-Teil ist:
+
+**Dateien:**
+- Neues Script `scanner/fetch_events.py` — Scraper/API-Client für echte Veranstaltungskalender (Stadt-Websites, Ticketportale). Schreibt in `local_events` im bestehenden Schema.
+- `core/data_access.py` — `events_range()` funktioniert bereits korrekt mit echten Daten, keine Änderung nötig
+- Bestehende `event_parkhaus`-Zuordnungen müssen für echte Events neu gemacht werden (manuell oder regelbasiert über Venue → nächstes Parkhaus)
+
+**Datenquellen:** Offizielle Stadt-Veranstaltungskalender scrapen:
+- Basel: basel.ch/veranstaltungen
+- Bern: bern.ch/veranstaltungen  
+- Luzern: luzern.ch/veranstaltungen
+- St.Gallen: stadt.sg.ch/veranstaltungen
+- Zürich: zuerich.com/veranstaltungen
+
+Zuerst die Seiten untersuchen (JSON-API? iCal? HTML?), dann pro Stadt einen Scraper schreiben. Relevante Felder: Titel, Venue/Ort, Start/Ende, Kategorie. Venue → Parkhaus-Zuordnung über Geodaten oder manuelle Tabelle.
+
+## Reihenfolge der Umsetzung
+
+1. **Punkt 2 zuerst** — Kalender-Features aktivieren (einfachster Fix: `kalender_spalten`-Aufruf in `build_horizon_frame` + DB-Tabellen)
+2. **Punkt 1** — Bias-Korrektur (unabhängig, sofort messbar)
+3. **Punkt 3** — Quantil + Klassifikator (braucht Schema-Änderung + neues Training)
+4. **Punkt 4** — Events (Datenbeschaffung, längste Laufzeit)
+
+## Verifizierung
+
+- Nach Punkt 1+2: Neu trainieren (`python -m forecast.train --env test`), Skill-Score vorher/nachher vergleichen
+- Nach Punkt 3: Prüfen dass `ai_predictions` die neuen Spalten befüllt
+- Nach Punkt 4: `SELECT * FROM local_events WHERE ...` zeigt echte Events
+- Alle Punkte einzeln testen, nicht gleichzeitig ändern
