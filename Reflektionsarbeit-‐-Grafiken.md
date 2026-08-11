@@ -18,7 +18,7 @@ flowchart TB
     subgraph RE["<b>REALISIERUNG</b>"]
         RE1["③ IBM AI Developer Professional Certificate\n④ Agentic AI\n⑤ KI-Projekte erfolgreich umsetzen"]
     end
-    C(("<b>Prädiktive<br/>Parkhaus-Lösung (PPL)</b><br/>"))
+    C(("<b>Prädiktive\nParkhaus-Lösung (PPL)</b>\n"))
 
     F <---> C
     R <---> C
@@ -27,7 +27,7 @@ flowchart TB
 
     subgraph Z["<b>ZEITACHSE 2026</b> — chronologische Besuchsreihenfolge ①–⑧"]
         direction LR
-        Mai["<b>Mai</b><br/>①<br/>▶ PPL Flask"] --> Jun["Jun"] --> Jul["<b>Jul</b><br/>② ③<br/>▶ PPL ML"] --> Aug["Aug"] --> Sep["Sep"] --> Okt["<b>Okt</b><br/>④"] --> Nov["<b>Nov</b><br/>⑤ ⑥ ⑦ ⑧"]
+        Mai["<b>Mai</b>\n①\n▶ PPL Flask"] --> Jun["Jun"] --> Jul["<b>Jul</b>\n② ③\n▶ PPL ML"] --> Aug["Aug"] --> Sep["Sep"] --> Okt["<b>Okt</b>\n④"] --> Nov["<b>Nov</b>\n⑤ ⑥ ⑦ ⑧"]
     end
 
     C <---> Z
@@ -67,14 +67,14 @@ Einordnung des Projekts: Städte/Parkleitsysteme heute auf Stufe 2–3, Zielbild
 
 ```mermaid
 flowchart LR
-    S1["<b>1 Initial</b><br/>sporadische, manuelle Erfassung<br/><i>keine Analytik</i>"]
-    S2["<b>2 Experimentell</b><br/>Sensordaten, einfache Dashboards<br/><i>Descriptive</i>"]
-    S3["<b>3 Definiert</b><br/>Datenstrategie, historische Muster<br/><i>Diagnostic</i>"]
-    S4["<b>4 Operational</b><br/>Prognosen im Prozess integriert<br/><i>Predictive</i>"]
-    S5["<b>5 Optimiert</b><br/>automatisierte Empfehlungen<br/><i>Prescriptive</i>"]
+    S1["<b>1 Initial</b>\nsporadische, manuelle Erfassung\n<i>keine Analytik</i>"]
+    S2["<b>2 Experimentell</b>\nSensordaten, einfache Dashboards\n<i>Descriptive</i>"]
+    S3["<b>3 Definiert</b>\nDatenstrategie, historische Muster\n<i>Diagnostic</i>"]
+    S4["<b>4 Operational</b>\nPrognosen im Prozess integriert\n<i>Predictive</i>"]
+    S5["<b>5 Optimiert</b>\nautomatisierte Empfehlungen\n<i>Prescriptive</i>"]
     S1 --> S2 --> S3 --> S4 --> S5
-    HEUTE["Städte / Parkleitsysteme<br/>heute: Stufe 2–3"]:::mark -.-> S3
-    ZIEL["Zielbild Projekt: Stufe 4<br/>Stufe 5 als Vision"]:::mark2 -.-> S4
+    HEUTE["Städte / Parkleitsysteme\nheute: Stufe 2–3"]:::mark -.-> S3
+    ZIEL["Zielbild Projekt: Stufe 4\nStufe 5 als Vision"]:::mark2 -.-> S4
     classDef mark fill:#fef3c7,stroke:#d97706,color:#1f2937
     classDef mark2 fill:#ccfbf1,stroke:#0d9488,color:#1f2937
     style S1 fill:#dbeafe,stroke:#3b82f6,color:#1f2937
