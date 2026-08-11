@@ -7,18 +7,17 @@
 ```mermaid
 flowchart TB
     subgraph F["<b>FUNDAMENT</b>"]
-        F1["⑥ AI &amp; Analytical Thinking<br/>"]
+        F1["⑥ AI & Analytical Thinking"]
     end
     subgraph R["<b>RAHMEN</b>"]
-        R1["① Innovationsmanagement<br/>im Führungsalltag<br/>② AI Management<br/>"]
+        R1["① Innovationsmanagement im Führungsalltag\n② AI Management"]
     end
     subgraph P["<b>PROZESS</b>"]
-        P1["⑦ AI Use Cases<br/>⑧ KI im Innovationsprozess<br/>"]
+        P1["⑦ AI Use Cases\n⑧ KI im Innovationsprozess"]
     end
     subgraph RE["<b>REALISIERUNG</b>"]
-        RE1["③ IBM AI Developer<br/>Professional Certificate<br/>④ Agentic AI<br/>⑤ KI-Projekte<br/>erfolgreich umsetzen<br/>"]
+        RE1["③ IBM AI Developer Professional Certificate\n④ Agentic AI\n⑤ KI-Projekte erfolgreich umsetzen"]
     end
-
     C(("<b>Prädiktive<br/>Parkhaus-Lösung (PPL)</b><br/>"))
 
     F <---> C
