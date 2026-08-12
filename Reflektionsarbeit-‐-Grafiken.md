@@ -2,7 +2,7 @@
 
 ---
 
-## Abbildung 1: Konzeptkarte der Learning Journey
+## Abbildung : Learning Journey
 
 ```mermaid
 flowchart TB
@@ -146,3 +146,150 @@ gantt
     section Phase 4
     Bewährung & Entscheidung        :8, 12
 ```
+
+
+
+## Abbildung 2: Value Proposition Canvas der Parkhaus-Lösung
+
+Das Lösungsangebot (Value Map) passt zum Kundenprofil (Jobs, Pains, Gains). Kernbotschaft: Der Fit entsteht nicht durch die Prognosekurve, sondern durch die Entscheidungsantwort.
+
+```mermaid
+flowchart LR
+    subgraph VM["◻ LÖSUNGSANGEBOT (Value Map)"]
+        direction TB
+        VM1["<b>Produkte &amp; Services</b><br/>Prädiktive Web-App (Cloud Run)<br/>Belegungsvorhersage auf Zielzeitpunkt (LightGBM)"]:::vm
+        VM2["<b>Pain Relievers</b><br/>Entscheidungsantwort statt Kurve<br/>«Parkhaus X um 19:00 Uhr fast voll»<br/>vor dem Entscheid verfügbar"]:::vm
+        VM3["<b>Gain Creators</b><br/>frühzeitige, planbare Verkehrsmittelwahl<br/>bewusster ÖV-Umstieg möglich"]:::vm
+    end
+    subgraph KP["◯ KUNDENPROFIL"]
+        direction TB
+        KP1["<b>Kundentätigkeiten (Jobs)</b><br/>rechtzeitig am Zielort ankommen (KKL Luzern)<br/>~30 Min vor Abfahrt: Auto oder ÖV?"]:::kp
+        KP2["<b>Schmerzen (Pains)</b><br/>Info «jetzt frei» kommt zu spät<br/>Unsicherheit zum Ankunftszeitpunkt"]:::kp
+        KP3["<b>Gewinne (Gains)</b><br/>Planbarkeit · Zeitersparnis<br/>gutes Gewissen bei der Wahl"]:::kp
+    end
+    VM1 -.-> KP1
+    VM2 ==>|Fit| KP2
+    VM3 -.-> KP3
+    classDef vm fill:#eff6ff,stroke:#2563eb,color:#1f2937
+    classDef kp fill:#fef3c7,stroke:#d97706,color:#1f2937
+```
+
+> Fit-Prinzip: Pain Relievers antworten auf die Pains, Gain Creators auf die Gains. Quelle: nach Osterwalder et al. (2014); Kundenprofil-Struktur nach HWZ (2026d).
+
+---
+
+## Abbildung 3: Reifegradmodell Data und AI
+
+Einordnung des Projekts: Städte/Parkleitsysteme heute auf Stufe 2–3, Zielbild Stufe 4 (Stufe 5 als Vision).
+
+```mermaid
+flowchart LR
+    S1["<b>1 Initial</b><br/>sporadische, manuelle Erfassung<br/><i>keine Analytik</i>"]
+    S2["<b>2 Experimentell</b><br/>Sensordaten, einfache Dashboards<br/><i>Descriptive</i>"]
+    S3["<b>3 Definiert</b><br/>Datenstrategie, historische Muster<br/><i>Diagnostic</i>"]
+    S4["<b>4 Operational</b><br/>Prognosen im Prozess integriert<br/><i>Predictive</i>"]
+    S5["<b>5 Optimiert</b><br/>automatisierte Empfehlungen<br/><i>Prescriptive</i>"]
+    S1 --> S2 --> S3 --> S4 --> S5
+    HEUTE["Städte / Parkleitsysteme<br/>heute: Stufe 2–3"]:::mark -.-> S3
+    ZIEL["Zielbild Projekt: Stufe 4<br/>Stufe 5 als Vision"]:::mark2 -.-> S4
+    classDef mark fill:#fef3c7,stroke:#d97706,color:#1f2937
+    classDef mark2 fill:#ccfbf1,stroke:#0d9488,color:#1f2937
+    style S1 fill:#dbeafe,stroke:#3b82f6,color:#1f2937
+    style S2 fill:#bfdbfe,stroke:#3b82f6,color:#1f2937
+    style S3 fill:#93c5fd,stroke:#2563eb,color:#1f2937
+    style S4 fill:#3b82f6,stroke:#1d4ed8,color:#ffffff
+    style S5 fill:#1d4ed8,stroke:#1e3a8a,color:#ffffff
+```
+
+---
+
+## Abbildung 4: LightGBM im Vergleich zu traditionellen Verfahren
+
+Modellwahl für die Belegungsprognose: tabellarische Zeitreihendaten mit kategorialen Merkmalen.
+
+```mermaid
+flowchart LR
+    subgraph T["TRADITIONELLE VERFAHREN · z.B. lineare Regression"]
+        direction TB
+        T1["− setzt lineare Zusammenhänge voraus"]
+        T2["− kategoriale Merkmale manuell umkodieren"]
+        T3["− Interaktionen manuell modellieren"]
+        T4["− einfach interpretierbar, begrenzte Genauigkeit"]
+    end
+    subgraph G["GRADIENT BOOSTING · LightGBM (Ke et al., 2017)"]
+        direction TB
+        G1["+ erfasst nichtlineare Muster automatisch"]
+        G2["+ verarbeitet kategoriale Merkmale direkt"]
+        G3["+ lernt Interaktionen selbständig aus den Daten"]
+        G4["+ hohe Genauigkeit bei geringem Rechenaufwand"]
+    end
+    T ==> G
+    style T fill:#ffffff,stroke:#6b7280,color:#1f2937
+    style G fill:#eff6ff,stroke:#2563eb,color:#1f2937
+```
+
+---
+
+## Abbildung 5: Design-Thinking-Doppeldiamant
+
+Der Prozess gemappt auf die Parkhaus-Lösung, mit Ampel-Selbstbewertung pro Phase (grün = sauber angewandt, gelb = teilweise, rot = Lücke).
+
+```mermaid
+flowchart LR
+    E["1 Empathize<br/><i>eigenes Entscheidungsverhalten<br/>(KKL, 30-Min-Entscheid)</i>"]:::rot
+    D["2 Define<br/><i>Value Proposition Canvas<br/>(→ Kap. 2.1)</i>"]:::gelb
+    I["3 Ideate<br/><i>Prognose-Ansätze,<br/>Vorbild SBB-App</i>"]:::rot
+    P["4 Prototype<br/><i>LightGBM + Crawler + Web-App<br/>(live MVP)</i>"]:::gruen
+    T["5 Test<br/><i>Nutzertest 9 Personen<br/>(Anhang D)</i>"]:::gruen
+    PR(["◆ PROBLEMRAUM"]):::raum
+    LR(["◆ LÖSUNGSRAUM"]):::raum
+    PR --- E --> D
+    D --> LR --- I --> P --> T
+    T -. "Learning Loop" .-> D
+    classDef gruen fill:#dcfce7,stroke:#16a34a,color:#1f2937
+    classDef gelb fill:#fef3c7,stroke:#d97706,color:#1f2937
+    classDef rot fill:#fee2e2,stroke:#dc2626,color:#1f2937
+    classDef raum fill:#e0e7ff,stroke:#4338ca,color:#1f2937
+```
+
+> Grün = sauber angewandt · Gelb = teilweise · Rot = Lücke. Prozessmodell nach Brown (2008); Systematisierung nach HWZ (2026e).
+
+---
+
+## Abbildung 6: Stakeholder-Matrix nach Einfluss und Interesse
+
+Kernaussage: Die Parkhausbetreiber sind vom Risikoträger zum Nutzniesser zu entwickeln.
+
+```mermaid
+quadrantChart
+    title Stakeholder nach Einfluss und Interesse
+    x-axis "Geringes Interesse" --> "Hohes Interesse"
+    y-axis "Geringer Einfluss" --> "Hoher Einfluss"
+    quadrant-1 "Eng einbinden"
+    quadrant-2 "Zufrieden halten"
+    quadrant-3 "Beobachten"
+    quadrant-4 "Informieren"
+    "Parkhausbetreiber": [0.32, 0.80]
+    "Städte / Open Data": [0.72, 0.68]
+    "Endnutzende": [0.72, 0.34]
+    "ÖV-Anbieter (SBB)": [0.22, 0.30]
+```
+
+> Die Parkhausbetreiber liegen im Feld «Zufrieden halten» (hoher Einfluss, zunächst geringes Interesse); Ziel ist ihre Bewegung Richtung «Eng einbinden».
+
+---
+
+## Abbildung 7: Umsetzungs-Roadmap über zwölf Monate
+
+Vier Phasen vom Fundament bis zum Weiterführungsentscheid.
+
+```mermaid
+timeline
+    title Umsetzungs-Roadmap (12 Monate)
+    Monat 1–2 · Phase 1 : Fundament & Datenstrategie : Crawler-Ausbau · Anreicherung (Wetter, Events, Ferien) · Datenkatalog
+    Monat 2–4 · Phase 2 : Modellreife & Nutzererlebnis : LightGBM-Ausbau · Unsicherheitsintervalle · UI nach Value Proposition · öffentlicher Prototyp
+    Monat 4–8 · Phase 3 : Pilotpartnerschaft & Governance : Betreiber gewinnen · Datennutzungs-Rahmenwerk · 3 Monate Testbetrieb
+    Monat 8–12 · Phase 4 : Bewährung & Entscheidung : KPI-Auswertung · Weiterführungsentscheid (skalieren / weiterbetreiben / abschliessen)
+```
+
+> Meilensteine: M1 Datenkatalog · M2 öffentlicher Prototyp · M3 Pilotvereinbarung · M4 Weiterführungsentscheid
