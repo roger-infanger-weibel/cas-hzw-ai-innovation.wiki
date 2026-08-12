@@ -1,5 +1,7 @@
 # Abbildungen der Reflexionsarbeit als Mermaid-Diagramme
 
+Erstellung der Bilder mit mermaid.live - wie auch mit Support von Claude und Gemini - zur grafischen Verbesserung der Anordnung und dem Style.
+
 ---
 
 ## Abbildung : Learning Journey
@@ -62,53 +64,6 @@ flowchart TB
 ---
 
 
-## Abbildung : Value Proposition Canvas
-
-```mermaid
-flowchart LR
-    %% Value Map Block
-    subgraph VM ["📦 LÖSUNGSANGEBOT (Value Map)"]
-        direction TB
-        VM1["<b>Produkte & Services</b><hr/>• Prädiktive Web-App (Cloud Run)<br/>• Belegungsvorhersage auf Zielzeitpunkt (LightGBM)"]:::vm_standard
-        VM2["<b><span style='color:white'>Pain Relievers</span></b><hr/><span style='color:white'>• Entscheidungsantwort statt Kurve<br/>• «Parkhaus X um 19:00 Uhr fast voll»<br/>• Vor dem Entscheid verfügbar</span>"]:::vm_pain
-        VM3["<b>Gain Creators</b><hr/>• Frühzeitige, planbare Verkehrsmittelwahl<br/>• Bewusster, stressfreier ÖV-Umstieg möglich"]:::vm_gain
-    end
-
-    %% Kundenprofil Block
-    subgraph KP ["👤 KUNDENPROFIL"]
-        direction TB
-        KP1["<b>Customer Jobs (Aufgaben)</b><hr/>• Rechtzeitig am Zielort ankommen (z. B. KKL Luzern)<br/>• ~30 Min. vor Abfahrt: Auto oder ÖV?"]:::kp_standard
-        KP2["<b><span style='color:white'>Pains (Schmerzen)</span></b><hr/><span style='color:white'>• Echtzeit-Info «jetzt frei» kommt zu spät<br/>• Unsicherheit bezüglich Ankunftszeitpunkt</span>"]:::kp_pain
-        KP3["<b>Gains (Gewinne)</b><hr/>• Hohe Planbarkeit & Zeitersparnis<br/>• Gutes Gefühl bei der Verkehrsmittelwahl"]:::kp_gain
-    end
-
-    %% Verbindungen (Der 'Fit')
-    VM1 -.-> KP1
-    VM2 == " Problemlösung " ==> KP2
-    VM3 -.-> KP3
-
-    %% --- STYLING ---
-
-    %% 1. Generelles Styling für die Container
-    style VM fill:#f8fafc,stroke:#0284c7,stroke-width:2px,rx:10,ry:10,color:#0f172a
-    style KP fill:#fffbeb,stroke:#d97706,stroke-width:2px,rx:10,ry:10,color:#0f172a
-
-    %% 2. Klassen-Definitionen für die Boxen (inkl. Farben)
-
-    %% Lösungsangebot (Blau)
-    classDef vm_standard fill:#e0f2fe,stroke:#0284c7,stroke-width:1px,color:#0f172a,rx:5,ry:5;
-    %% Pain Reliever (Rot) - Text weiß für Kontrast
-    classDef vm_pain fill:#ef4444,stroke:#b91c1c,stroke-width:2px,rx:5,ry:5;
-    %% Gain Creator (Grün)
-    classDef vm_gain fill:#bbf7d0,stroke:#16a34a,stroke-width:2px,color:#166534,rx:5,ry:5;
-
-    %% Kundenprofil (Gelb/Orange)
-    classDef kp_standard fill:#fef3c7,stroke:#d97706,stroke-width:1px,color:#0f172a,rx:5,ry:5;
-    %% Pains (Rot) - Text weiß für Kontrast
-    classDef kp_pain fill:#ef4444,stroke:#b91c1c,stroke-width:2px,rx:5,ry:5;
-    %% Gains (Grün)
-    classDef kp_gain fill:#bbf7d0,stroke:#16a34a,stroke-width:2px,color:#166534,rx:5,ry:5;
-```
 
 ## Abbildung 2: Reifegradmodell Data und AI
 
