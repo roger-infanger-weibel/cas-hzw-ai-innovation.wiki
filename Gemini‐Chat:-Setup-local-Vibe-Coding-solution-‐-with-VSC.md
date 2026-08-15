@@ -19,6 +19,9 @@ Ollama fungiert als dein lokaler Server. Er führt das Gehirn der KI komplett of
      ```
    * *Hinweis:* Ollama lädt das ca. 1 GB große Modell herunter. Sobald der Fortschrittsbalken 100 % erreicht hat, ist das Modell einsatzbereit auf deiner Festplatte gespeichert. Du kannst das CMD-Fenster danach schließen.
 
+<img width="1638" height="435" alt="image" src="https://github.com/user-attachments/assets/e4a3d80c-7059-45b8-8cab-221ab4c2f430" />
+
+
 ---
 
 ## 2. Schritt: VS Code & KI-Erweiterung einrichten
@@ -34,27 +37,9 @@ Wir nutzen **Visual Studio Code** in Kombination mit der Open-Source-Erweiterung
 
 2. **Verbindung zur lokalen KI konfigurieren:**
    * Klicke auf das neue **Continue-Symbol**, um die Seitenleiste zu öffnen.
-   * Klicke ganz unten in dieser Leiste auf das kleine **Zahnrad-Symbol** (Settings). Es öffnet sich die Datei `config.json`.
-   * Ersetze den Inhalt komplett durch die folgende Konfiguration, damit die Erweiterung dein lokales Modell anspricht:
+   * Klicke ganz unten in dieser Leiste auf **+** Symbol und wähle Local.
 
-```json
-{
-  "models": [
-    {
-      "title": "Qwen 1.5B Coder",
-      "provider": "ollama",
-      "model": "qwen2.5-coder:1.5b"
-    }
-  ],
-  "tabAutocompleteModel": {
-    "title": "Qwen 1.5B Coder Autocomplete",
-    "provider": "ollama",
-    "model": "qwen2.5-coder:1.5b"
-  }
-}
-```
-
-3. **Speichern:** Drücke **Strg + S**, um die Datei zu speichern, und schließe sie wieder.
+<img width="2474" height="1330" alt="image" src="https://github.com/user-attachments/assets/e93884e9-d9f0-4c7c-be25-aeb02ce8eae2" />
 
 ---
 
