@@ -37,9 +37,14 @@ Wir nutzen **Visual Studio Code** in Kombination mit der Open-Source-Erweiterung
 
 2. **Verbindung zur lokalen KI konfigurieren:**
    * Klicke auf das neue **Continue-Symbol**, um die Seitenleiste zu öffnen.
-   * Klicke ganz unten in dieser Leiste auf **+** Symbol und wähle Local.
+   * Klicke ganz unten in dieser Leiste auf **+** Symbol und wähle Local. Dann kann via Dialog das Llama Autodetected und konfiguriert werden.
 
 <img width="2474" height="1330" alt="image" src="https://github.com/user-attachments/assets/e93884e9-d9f0-4c7c-be25-aeb02ce8eae2" />
+
+   * Hier der Beweis, dass es funktioniert:
+
+<img width="2509" height="1118" alt="image" src="https://github.com/user-attachments/assets/7ad03e0b-9a02-4dd4-afe0-12abdc0429b9" />
+
 
 ---
 
