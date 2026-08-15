@@ -29,6 +29,7 @@ Wir nutzen **Visual Studio Code** in Kombination mit der Open-Source-Erweiterung
    * Öffne **VS Code**.
    * Klicke in der linken vertikalen Leiste auf das **Erweiterungen-Symbol** (vier Quadrate).
    * Suche nach `Continue` und klicke beim Eintrag **"Continue - Llama 3, GPT-4o, and Claude 3.5"** auf **Installieren**.
+     https://docs.continue.dev/
    * Nach der Installation erscheint ein neues **"C"-Symbol** in der linken Leiste.
 
 2. **Verbindung zur lokalen KI konfigurieren:**
