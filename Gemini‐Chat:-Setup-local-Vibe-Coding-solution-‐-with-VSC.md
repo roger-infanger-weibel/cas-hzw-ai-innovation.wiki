@@ -19,7 +19,7 @@ Ollama fungiert als dein lokaler Server. Er führt das Gehirn der KI komplett of
      ```
    * *Hinweis:* Ollama lädt das ca. 1 GB große Modell herunter. Sobald der Fortschrittsbalken 100 % erreicht hat, ist das Modell einsatzbereit auf deiner Festplatte gespeichert. Du kannst das CMD-Fenster danach schließen.
 
-<img width="1638" height="435" alt="image" src="https://github.com/user-attachments/assets/e4a3d80c-7059-45b8-8cab-221ab4c2f430" />
+<img alt="image" src="https://github.com/user-attachments/assets/e4a3d80c-7059-45b8-8cab-221ab4c2f430" />
 
 
 ---
@@ -39,11 +39,11 @@ Wir nutzen **Visual Studio Code** in Kombination mit der Open-Source-Erweiterung
    * Klicke auf das neue **Continue-Symbol**, um die Seitenleiste zu öffnen.
    * Klicke ganz unten in dieser Leiste auf **+** Symbol und wähle Local. Dann kann via Dialog das Llama Autodetected und konfiguriert werden.
 
-<img width="2474" height="1330" alt="image" src="https://github.com/user-attachments/assets/e93884e9-d9f0-4c7c-be25-aeb02ce8eae2" />
+<img alt="image" src="https://github.com/user-attachments/assets/e93884e9-d9f0-4c7c-be25-aeb02ce8eae2" />
 
    * Hier der Beweis, dass es funktioniert:
 
-<img width="2509" height="1118" alt="image" src="https://github.com/user-attachments/assets/7ad03e0b-9a02-4dd4-afe0-12abdc0429b9" />
+<img alt="image" src="https://github.com/user-attachments/assets/7ad03e0b-9a02-4dd4-afe0-12abdc0429b9" />
 
 
 ---
