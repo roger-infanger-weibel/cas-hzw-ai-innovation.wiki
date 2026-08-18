@@ -10,3 +10,6 @@ Das Konzept meiner ersten Vibe Coding Lösung war sehr einfach und komplett inne
 
 Detals zur Lösung stehen noch hier:
 [ReadMe](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/blob/main/luzern-parking-monitoring/README.md)**
+
+Wie folgt ein Screenshot der Frontend Lösung, welche direkt als "Github Page" gelaufen ist:
+<img alt="image" src="https://github.com/user-attachments/assets/674f3376-82ab-4e73-86ad-c8aaac0b93eb" />
