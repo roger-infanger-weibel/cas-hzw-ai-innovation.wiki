@@ -8,10 +8,12 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 
 
 ## Change Log
-- 202601: First setup of Crawler - hosted directly on Github (with Events) - created with Google Antigravity
+- 202601: First setup of Crawler - limited to Lucerne - hosted directly on Github (with Events) - created with Google Antigravity
+- 202605: Rebuild solution based on Python Flask UI - hosted on Azure Cloud
 - 202606: Created new Google Studio AI Page - with more Features
-- 202607: Setup own Test-Database and own Crawler (Parking, Event,Weather) - MariaDB
+- 202607: Setup own Test-Database and own Crawler (Parking, Event,Weather) - MariaDB - and moved servers to Linux VPS IONOS
 - 202607: Code changes to improve parsing data quality - Claude Opus 4.*
+- 202608: Improved UX solution - based on personas
 
 ## Solution 
 | Topic | App| Description | CodeURL | 
