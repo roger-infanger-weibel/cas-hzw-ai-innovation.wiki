@@ -25,7 +25,8 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 
 Impressions:
 
-<img alt="image" src="https://github.com/user-attachments/assets/1196ee86-c2f1-4366-92db-8a661a3ea6a7" />
+<img alt="image" src="https://github.com/user-attachments/assets/1196ee86-c2f1-4366-92db-8a661a3ea6a7" 
+     style="background-color: #fff; padding: 15px 15px 40px 15px; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.15); transform: rotate(-1deg); max-width: 100%; height: auto;" />
 
 # Google AI Studio - Solutions
 
@@ -38,22 +39,28 @@ Impressions:
 
 Code Impressions:
 
-<img alt="image" src="https://github.com/user-attachments/assets/023cfcb9-ba88-4bc7-bda6-f531e7b6034a" />
+<img alt="image" src="https://github.com/user-attachments/assets/023cfcb9-ba88-4bc7-bda6-f531e7b6034a"
+     style="background-color: #fff; padding: 15px 15px 40px 15px; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.15); transform: rotate(-1deg); max-width: 100%; height: auto;" />
 
-UI Impressions:
+UI Sample:
 
-<img alt="image" src="https://github.com/user-attachments/assets/a2ad2c9f-d67c-4670-be69-40537e7ba16a" />
+<img alt="image" src="https://github.com/user-attachments/assets/a2ad2c9f-d67c-4670-be69-40537e7ba16a" 
+     style="background-color: #fff; padding: 15px 15px 40px 15px; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.15); transform: rotate(-1deg); max-width: 100%; height: auto;" />
 
 
 # Google Antigravity
 
 | Topic | App| Description | PublicURL | CodeURL | 
 | --- | --- | --- | --- | --- | 
-| Parkhaus | Belegungsprognose Luzern | Forecasting Parkhaus Slots | not active anymore | [Github-Repo](https://github.com/roger-infanger-weibel/parkhaus-monitoring-schweiz) |
+| Parkhaus | Belegungsprognose Luzern | Forecasting Parkhaus Slots | not active anymore | [Github-Repo](https://github.com/roger-infanger-weibel/luzern-parking-monitoring) |
 
-Impressions:
-<img alt="image" src="https://github.com/user-attachments/assets/03b145af-5b5c-48ee-8271-e181ad28d784" />
+Code Impression:
+<img alt="image" src="https://github.com/user-attachments/assets/03b145af-5b5c-48ee-8271-e181ad28d784" 
+     style="background-color: #fff; padding: 15px 15px 40px 15px; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.15); transform: rotate(-1deg); max-width: 100%; height: auto;" />
 
+UI Sample:
+<img alt="image" src="https://github.com/user-attachments/assets/567e1e3f-d8d7-4af2-a71c-5ca46b83bdda" 
+     style="background-color: #fff; padding: 15px 15px 40px 15px; border: 1px solid #ddd; box-shadow: 0 4px 8px rgba(0,0,0,0.15); transform: rotate(-1deg); max-width: 100%; height: auto;" />
 
 
 
