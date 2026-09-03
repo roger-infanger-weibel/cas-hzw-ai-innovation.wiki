@@ -15,6 +15,7 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 - 202607: Code changes to improve parsing data quality - Claude Opus 4.*
 - 202608: Improved UX solution - based on personas
 - 202609: Monitor R² Value - should be better next 2 weeks - as some parameters have been optimized
+- 202609: First steps with Claude Agents / Cloud Routines - what will provide latest news and update my Glossary on a weekly base
 
 ## Solution 
 | Topic | App| Description | CodeURL | 
