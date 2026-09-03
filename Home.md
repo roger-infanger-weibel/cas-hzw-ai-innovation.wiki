@@ -19,8 +19,9 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 ## Solution 
 | Topic | App| Description | CodeURL | 
 | --- | --- | --- | --- | 
+| Parkhaus | [FastAPI](https://parkhaus-wetter.roil.ch/) | New User Portal | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/FastAPI-ML) |
+| Parkhaus | [Flask WebApp](http://87.106.222.137/) | Old User Portal | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/flask) |
 | Parkhaus | [Data Crawler](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/scanner/README.md)  | Get Weather, Event and Parking Data every 15 minutes | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/scanner) |
-| Parkhaus | [Flask WebApp](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/flask/web_server.py) | Monitoring Page | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/flask) |
 
 <img alt="image" src="https://github.com/user-attachments/assets/1196ee86-c2f1-4366-92db-8a661a3ea6a7" />
 
