@@ -65,6 +65,30 @@ flowchart TB
 
 
 
+## Abbildung : Four types of analytics
+```mermaid
+flowchart LR
+    Q["Question<br/><i>Auto oder ÖV?</i>"]:::band --> D["Data<br/><i>Crawler · 5 Städte<br/>Wetter · Events</i>"]:::band
+    D --> DE["Descriptive<br/>«Was ist jetzt frei?»<br/>Parkleitsystem heute"]:::a1
+    D --> DI["Diagnostic<br/>«Warum war es voll?»<br/>historische Muster"]:::a2
+    D --> PR["Predictive ◀ heute<br/>«Was wird frei sein?»<br/>LightGBM-Prognose"]:::a3
+    D --> PS["Prescriptive ◀ Vision<br/>«Was soll ich tun?»<br/>Ampel-Antwort → Agent"]:::a4
+    DE --> DEC["Decision<br/><i>Auto oder ÖV?</i>"]:::band
+    DI --> DEC
+    PR --> DEC
+    PS --> DEC
+    DEC --> AC["Action<br/><i>rechtzeitig umsteigen</i>"]:::band
+    AC --> VA["Value<br/><i>planbar ankommen,<br/>ÖV entlastet</i>"]:::val
+    VA -. "Feedback = Learning Loops" .-> D
+    classDef band fill:#2563eb,stroke:#1e3a8a,color:#ffffff
+    classDef val fill:#bbf7d0,stroke:#16a34a,color:#1f2937
+    classDef a1 fill:#dbeafe,stroke:#2563eb,color:#1f2937
+    classDef a2 fill:#bfdbfe,stroke:#2563eb,color:#1f2937
+    classDef a3 fill:#60a5fa,stroke:#1d4ed8,color:#1f2937
+    classDef a4 fill:#1d4ed8,stroke:#1e3a8a,color:#ffffff
+```
+
+
 ## Abbildung 2: Reifegradmodell Data und AI
 
 Einordnung des Projekts: Städte/Parkleitsysteme heute auf Stufe 2–3, Zielbild Stufe 4 (Stufe 5 als Vision).
