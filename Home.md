@@ -23,9 +23,9 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 | Parkhaus | [Flask WebApp](http://87.106.222.137/) | Old User Portal | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/flask) |
 | Parkhaus | [Data Crawler](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/scanner/README.md)  | Get Weather, Event and Parking Data every 15 minutes | [Github-Folder](https://github.com/roger-infanger-weibel/parkhaus-data-crawler/tree/main/scanner) |
 
+Impressions:
+
 <img alt="image" src="https://github.com/user-attachments/assets/1196ee86-c2f1-4366-92db-8a661a3ea6a7" />
-
-
 
 # Google AI Studio - Solutions
 
@@ -36,16 +36,22 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 | Billard | [Private Challenge](https://aistudio.google.com/u/1/apps/d25308f5-16c0-4db4-9ce1-a1ac55b77422?showPreview=true&showAssistant=true) | Scorecard | [Cup Tracker](https://erlencup-wanderpokal-tracker.ai.studio) | | 
 | WebPageTracker | [WebPage Change Tracking](https://aistudio.google.com/u/1/apps/8dd11c26-ffbb-4b9b-a4bf-355c2428ea39?showPreview=true&showAssistant=true&project=gen-lang-client-0086328514) | Used e.g. for HWZ Page Monitoring | [AdminPage](https://web-page-change-tracker.ai.studio) | - | 
 
+Code Impressions:
+
 <img alt="image" src="https://github.com/user-attachments/assets/023cfcb9-ba88-4bc7-bda6-f531e7b6034a" />
+
+UI Impressions:
+
+<img alt="image" src="https://github.com/user-attachments/assets/a2ad2c9f-d67c-4670-be69-40537e7ba16a" />
 
 
 # Google Antigravity
 
 | Topic | App| Description | PublicURL | CodeURL | 
 | --- | --- | --- | --- | --- | 
-| Parkhaus | [Belegungsprognose](https://parkhaus.roil.ch/) | Forecasting Parkhaus Slots | [Parkhaus-Belegung](https://parkhaus.roil.ch/) | [Github-Repo](https://github.com/roger-infanger-weibel/parkhaus-monitoring-schweiz) |
+| Parkhaus | Belegungsprognose Luzern | Forecasting Parkhaus Slots | not active anymore | [Github-Repo](https://github.com/roger-infanger-weibel/parkhaus-monitoring-schweiz) |
 
-
+Impressions:
 <img alt="image" src="https://github.com/user-attachments/assets/03b145af-5b5c-48ee-8271-e181ad28d784" />
 
 
