@@ -14,6 +14,7 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 - 202607: Setup own Test-Database and own Crawler (Parking, Event,Weather) - MariaDB - and moved servers to Linux VPS IONOS
 - 202607: Code changes to improve parsing data quality - Claude Opus 4.*
 - 202608: Improved UX solution - based on personas
+- 202609: Monitor R² Value - should be better next 2 weeks - as some parameters have been optimized
 
 ## Solution 
 | Topic | App| Description | CodeURL | 
