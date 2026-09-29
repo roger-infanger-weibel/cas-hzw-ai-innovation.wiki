@@ -98,6 +98,6 @@ Hier sind die aktuellen sieben Mitglieder des Schweizer Bundesrates (Stand: Sept
 **Quellen:** [Bundesrat der Schweiz (admin.ch)](https://www.admin.ch/de/bundesrat-mitglieder), [Wikipedia: Bundesrat (Schweiz)](https://de.wikipedia.org/wiki/Bundesrat_(Schweiz))
 
 
-## Bonus Chat mit Apertus Mini
+## Bonus: Chat mit Apertus Mini
 
-<img width="1920" height="2479" alt="image" src="https://github.com/user-attachments/assets/77077727-8a78-4e90-9c8d-69a2a23c3ebe" />
+<img alt="image" src="https://github.com/user-attachments/assets/77077727-8a78-4e90-9c8d-69a2a23c3ebe" />
