@@ -38,7 +38,7 @@ Felix Rielle (EVP)
 Diese Liste ist jedoch nicht vollständig und kann je nach Quelle leicht variieren.
 ```
 
-##Apertus-8B Chatbot
+## Apertus-8B Chatbot
 https://huggingface.co/spaces/akhaliq/Apertus-8B-Instruct-2509
 
 ```
