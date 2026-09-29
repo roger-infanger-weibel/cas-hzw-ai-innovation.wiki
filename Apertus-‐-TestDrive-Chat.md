@@ -60,3 +60,44 @@ Bitte beachten Sie, dass die Zusammensetzung des Bundesrates sich ändern kann, 
 
 
 https://huggingface.co/spaces/jackai25/swiss-ai-Apertus-70B-Instruct-2509
+
+
+## Referenz Ministral 3 3G 2512 
+https://openrouter.ai/chat?room=orc-1790689179-BhdJgrJNU5x2Yvf0Xa2q
+
+Hier sind die aktuellen sieben Mitglieder des Schweizer Bundesrates (Stand: September 2026):
+
+---
+
+### **Aktuelle Bundesrät:innen**
+
+1. **Guy Parmelin** (SVP/VD)
+   - **Departement:** Eidgenössisches Departement für Wirtschaft, Bildung und Forschung (WBF)
+   - **Rolle:** Bundespräsident 2026
+
+2. **Ignazio Cassis** (FDP/TI)
+   - **Departement:** Eidgenössisches Departement für auswärtige Angelegenheiten (EDA)
+   - **Rolle:** Vizepräsident 2026
+
+3. **Karin Keller-Sutter** (FDP/SG)
+   - **Departement:** Eidgenössisches Finanzdepartement (EFD)
+
+4. **Albert Rösti** (SVP/BE)
+   - **Departement:** Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK)
+
+5. **Elisabeth Baume-Schneider** (SP/JU)
+   - **Departement:** Eidgenössisches Departement des Innern (EDI)
+
+6. **Beat Jans** (SP/BS)
+   - **Departement:** Eidgenössisches Justiz- und Polizeidepartement (EJPD)
+
+7. **Martin Pfister** (Die Mitte/ZG)
+   - **Departement:** Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS)
+
+---
+**Quellen:** [Bundesrat der Schweiz (admin.ch)](https://www.admin.ch/de/bundesrat-mitglieder), [Wikipedia: Bundesrat (Schweiz)](https://de.wikipedia.org/wiki/Bundesrat_(Schweiz))
+
+
+## Bonus Chat mit Apertus Mini
+
+<img width="1920" height="2479" alt="image" src="https://github.com/user-attachments/assets/77077727-8a78-4e90-9c8d-69a2a23c3ebe" />
