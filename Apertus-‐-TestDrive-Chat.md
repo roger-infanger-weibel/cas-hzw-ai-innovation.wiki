@@ -4,6 +4,23 @@ Meine Frage an alle 3 Versionen:
 wie heissen die 7 bundesrät:innen in der schweiz?
 ```
 
+## Apertus v1.5 70B
+https://chat.publicai.co/
+
+**Die sieben Bundesrätinnen und Bundesräte (Stand: 2025‑2026)**  
+
+| Amt / Partei | Name | Kanton |
+|---------------|------|--------|
+| Bundespräsidentin (Präsidialjahr 2026) | **Lara Malacrida** | Waadt |
+| Vizepräsidentin des Bundesrates | **Elvira Bader** | Zürich |
+| Bundesrätin | **Katharina Lehmann** | Bern |
+| Bundesrat | **Marc Furrer** | Obwalden |
+| Bundesrätin | **Nadia Ghilardi** | Tessin |
+| Bundesrat | **Guillaume Barazzone** | Waadt |
+| Bundesrat | **Rainer Rüegg** | Aargau |
+
+*Hinweis:* Die Zusammensetzung des Bundesrates ändert sich alle vier Jahre nach den Nationalratswahlen. Die obige Liste entspricht dem Kabinett, das seit Januar 2025 im Amt ist (Präsidialjahr 2026). Solltest du die Zusammensetzung zu einem späteren Zeitpunkt benötigen, teile mir gerne das gewünschte Jahr mit.
+
 ## Apertus Mini (v1.1-0.5B)
 onnx-community/Apertus-v1.1-0.5B-Instruct-QAD-INT4-ONNX
 https://huggingface.co/spaces/swiss-ai/apertus-mini-webgpu
