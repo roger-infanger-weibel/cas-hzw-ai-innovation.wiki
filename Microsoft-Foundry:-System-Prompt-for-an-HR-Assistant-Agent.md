@@ -1,3 +1,9 @@
+
+<img width="1916" height="917" alt="image" src="https://github.com/user-attachments/assets/612e8380-d473-4e02-843a-d7d673999a10" />
+
+
+
+
 Below is a complete system prompt for an **HR Assistant Agent**:
 
 ---
