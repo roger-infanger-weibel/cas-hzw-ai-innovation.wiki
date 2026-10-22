@@ -58,8 +58,6 @@ Hier sind klare Beispiele für die drei Stufen anhand eines praktischen Anwendun
 
 ---
 
-Möchtest du zu einer dieser Stufen ein konkretes Code-Beispiel oder einen tieferen Einblick?
-
 Hier sind klare Beispiele für die drei Stufen anhand eines praktischen Anwendungsfalls (z. B. einem KI-Assistenten für die Verwaltung oder den Kundenservice):
 
 ---
@@ -115,5 +113,3 @@ Hier sind klare Beispiele für die drei Stufen anhand eines praktischen Anwendun
 
 
 ---
-
-Möchtest du zu einer dieser Stufen ein konkretes Code-Beispiel oder einen tieferen Einblick?
