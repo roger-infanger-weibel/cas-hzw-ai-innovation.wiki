@@ -115,6 +115,25 @@ Hier sind die aktuellen sieben Mitglieder des Schweizer Bundesrates (Stand: Sept
 **Quellen:** [Bundesrat der Schweiz (admin.ch)](https://www.admin.ch/de/bundesrat-mitglieder), [Wikipedia: Bundesrat (Schweiz)](https://de.wikipedia.org/wiki/Bundesrat_(Schweiz))
 
 
-## Bonus: Chat mit Apertus Mini
+## Bonus1 : Chat mit Apertus Mini
 
 <img alt="image" src="https://github.com/user-attachments/assets/77077727-8a78-4e90-9c8d-69a2a23c3ebe" />
+
+
+## Bonus 2: Coding with Apertus Mini
+
+Ich habe gefragt, wo bei diesem code ein Fehler ist.
+
+```
+# Fehlerhaftes Python-Programm
+
+def begruessung(name)
+    # 1. SyntaxError: Nach der Funktionsdefinition fehlt ein Doppelpunkt ':'
+    
+    text = "Hallo " + nachname 
+    # 2. NameError: Die Variable 'nachname' wurde nirgends definiert 
+    
+    print(text)
+
+begruessung("Anna")
+```
