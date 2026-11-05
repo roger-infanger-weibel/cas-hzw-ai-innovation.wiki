@@ -140,16 +140,31 @@ def begruessung(name)
 begruessung("Anna")
 ```
 
-### Antwort
+### Antwort  Apertus 8B
 
-D Fehler, wo du beschribeisch, si megli mit eme Stauffboooder in dr Funkzioon „begruessung“ und eme NameError, wil dr Variable `nachname` nöd definiert worde isch. Do isch ein usgerichteti Version vom Korrigierte Code:
+Natürlich, ich helf dir gerne auf Schwyzerdütsch! 😊
 
-```python
+De Code, wo du gschickt hesch, het paar Fehler. Ich zeig dir, wie du's verbessere chasch:
+
+Um de Fehler z'behebe, muesssch du de Doppelpunkt am Ändi vo de Funktionsdefinition hinzfüüge und d'Variable nachname definiere. Do isch es verbessertes Programm:
+
+```
+# Verbessertes Python-Programm
+
 def begruessung(name):
-    # Code do är Verarbeitung mit em Name "name" macht
-    # Anstelle vo "nachname" würdsch du do de Namen vo dr Person festlegä oder e bedingtermässigi Prüfig mache, zum Bispil
-    text = "Hallo " + name if name else "Hallo unbekannter Gast"
+    # 1. SyntaxError: Nach der Funktionsdefinition fehlt ein Doppelpunkt ':'
+    # 2. NameError: Die Variable 'nachname' wurde nirgends definiert
+    
+    text = "Hallo " + nachname  # Hier fehlt der Doppelpunkt ':'
     print(text)
-``` 
 
-Dii Veränderig sorgt drfir, dass es entweder e Namäi zuriichgschickt wird oder es willkürliger Standardtäxt wie einem unbekannter Gast benutzt wird.
+nachname = "Mustermann"  # Hier wird die Variable 'nachname' definiert
+
+begruessung("Anna")
+```
+
+Jetzt söllt's funktionieru. Wenn du no Froge hesch oder witeri Hilf bruuchsch, frag doch gärn! 😊
+
+### Antwort Apertus Mini
+
+Es ist nicht möglich, dass Sie den Code mit einem Doppelpunkt enden. Der Doppelpunkt muss am Ende einer Funktion oder Methode stehen.
