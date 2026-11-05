@@ -122,7 +122,9 @@ Hier sind die aktuellen sieben Mitglieder des Schweizer Bundesrates (Stand: Sept
 
 ## Bonus 2: Coding with Apertus Mini
 
-Ich habe gefragt, wo bei diesem code ein Fehler ist.
+### Anfrage
+
+Chasch mier uf switzerdütsch hälfe - dä code lauft need?
 
 ```
 # Fehlerhaftes Python-Programm
@@ -137,3 +139,17 @@ def begruessung(name)
 
 begruessung("Anna")
 ```
+
+### Antwort
+
+D Fehler, wo du beschribeisch, si megli mit eme Stauffboooder in dr Funkzioon „begruessung“ und eme NameError, wil dr Variable `nachname` nöd definiert worde isch. Do isch ein usgerichteti Version vom Korrigierte Code:
+
+```python
+def begruessung(name):
+    # Code do är Verarbeitung mit em Name "name" macht
+    # Anstelle vo "nachname" würdsch du do de Namen vo dr Person festlegä oder e bedingtermässigi Prüfig mache, zum Bispil
+    text = "Hallo " + name if name else "Hallo unbekannter Gast"
+    print(text)
+``` 
+
+Dii Veränderig sorgt drfir, dass es entweder e Namäi zuriichgschickt wird oder es willkürliger Standardtäxt wie einem unbekannter Gast benutzt wird.
