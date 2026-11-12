@@ -158,6 +158,67 @@ timeline
 
 ---
 
+
+## Abbildung: KI-Solution-Registierung 
+
+
+```mermaid
+usecaseDiagram
+    %% --- Akteure ---
+    :KI-Projektteam: as ProjectTeam
+    :Data Team: as DataTeam
+    :Security Team: as SecurityTeam
+    :Data Management Team: as DataMgmtTeam
+    :Anfragendes System / User: as Requestor
+    
+    %% --- Das System: Zentrale KI-Registrierung ---
+    rectangle "Zentrale KI-Registrierungs-Lösung (Governance)" {
+        
+        %% Kern-Anwendungsfälle
+        (UC1: KI-Lösung registrieren) as (UC1)
+        (UC2: Dokumentation einreichen\n& Checkliste bearbeiten) as (UC2)
+        (UC3: Metadaten pflegen\n/Inventar führen) as (UC3)
+        (UC4: Review durchführen\n& Freigabe erteilen) as (UC4)
+        
+        %% Erweiterte Anwendungsfälle (Zulieferung)
+        (UC5: Security-Metadaten\nzuliefern) as (UC5)
+        (UC6: Datenquellen-Verknüpfung\nherstellen) as (UC6)
+        
+        %% Validierung bei API-Anfragen
+        (UC7: KI-Anfrage validieren\n<color:red>via Referenz-ID</color>) as (UC7)
+        
+        %% Beziehungen innerhalb des Systems
+        (UC1) <.. (UC2) : <<include>>
+        (UC1) <.. (UC3) : <<include>>
+        (UC4) ..> (UC1) : <<extend>> \n(nur wenn vollständig)
+    }
+    
+    %% --- Verbindungen (Akteure zu Use Cases) ---
+    
+    %% KI-Team: Initiiert und dokumentiert
+    ProjectTeam --> (UC1)
+    ProjectTeam --> (UC2)
+    ProjectTeam --> (UC3)
+    
+    %% Governance Rollen: Review und Freigabe
+    DataTeam --> (UC4)
+    SecurityTeam --> (UC4)
+    DataMgmtTeam --> (UC4)
+    
+    %% Automatisierte/Spezialisierte Zulieferung von Metadaten
+    SecurityTeam --> (UC5)
+    DataMgmtTeam --> (UC6)
+    
+    %% Laufzeit-Validierung
+    Requestor --> (UC7)
+    (UC7) ..> (UC3) : <<access>> \n(prüft Status/ID)
+
+    %% --- Notizen für Mermaid (optional, falls unterstützt) ---
+    %% Note right of (UC1) : "Zwang: Ohne vollständige\nDokumentation & Approval\nkein Pilot-Status"
+    %% Note right of (UC7) : "Jeder KI-Request muss eine validierte\nRegistry-ID vorweisen"
+```
+
+
 ### Alternative (Gantt)
 
 ```mermaid
