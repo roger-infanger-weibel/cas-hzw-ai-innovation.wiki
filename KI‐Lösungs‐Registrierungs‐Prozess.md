@@ -69,6 +69,26 @@ block-beta
 
 ## KI-Registrierung: Use Cases und Akteure
 
+### Use Cases kompakt
+
+| Nr. | Use Case | Ph. | D | Z |
+|---|---|:-:|:-:|:-:|
+| UC1 | KI-Lösung registrieren, Referenz erhalten | 1 | 1 | 1 |
+| UC2 | Dokumentation & Checkliste | 2 | 1 | 0 |
+| UC3 | Ownership, Metadaten & Stakeholder | 2 | 3 | 0 |
+| UC5 | Metadaten zentral zuliefern | 2 | 0 | 4 |
+| UC4 | Review & Freigabe | 3 | 1 | 3 |
+| UC6 | Pilot zulassen, Referenz freischalten | 3 | 0 | 1 |
+| UC7 | Referenz & Status bei jeder KI-Anfrage prüfen | 4 | 1 | 2 |
+| UC12 | Schatten-KI erkennen & nachregistrieren | 4 | 0 | 2 |
+| UC8 | Inventar & Status führen und auswerten | 5 | 0 | 3 |
+| UC9 | Betrieb überwachen, Incidents melden | 5 | 1 | 2 |
+| UC10 | Rezertifizierung | 5 | 1 | 1 |
+| UC11 | Stilllegen, Referenz sperren | 6 | 1 | 2 |
+
+Ph. = Phase: 1 Registrieren, 2 Vorbereiten, 3 Freigeben, 4 Durchsetzen, 5 Betreiben, 6 Beenden.
+D / Z = Anzahl beteiligter dezentraler / zentraler Akteure.
+
 ### Use Cases der KI-Registrierung
 
 | Nr. | Use Case | Phase | Dezentrale Akteure | Zentrale Akteure |
