@@ -228,7 +228,91 @@ block-beta
   class L1,L2,L3 bandLabel
 ```
 
-## KI-Solution-Registierung - Use Cases
+## KI-Registrierung: Use Cases und Akteure
+
+### Use Cases der KI-Registrierung
+
+| Nr. | Use Case | Phase | Dezentrale Akteure | Zentrale Akteure |
+|---|---|---|---|---|
+| UC1 | KI-Lösung registrieren & Registrierungsreferenz erhalten | 1 Registrieren | KI-Projektteam oder KI-User | KI Enablement & Training Team |
+| UC2 | Dokumentation einreichen & Checkliste bearbeiten | 2 Vorbereiten | KI-Projektteam oder KI-User | – |
+| UC3 | Ownership, Metadaten & Stakeholderlist festlegen und pflegen | 2 Vorbereiten | KI-Projektteam oder KI-User, Business und Process Owner, Data Owner und Data Steward der Domäne | – |
+| UC4 | Review durchführen & Freigabe erteilen | 3 Freigeben | Länder-Compliance und Legal | KI Governance Team, KI Strategy Team, KI Council |
+| UC5 | Datafeed Central Config Mgmt (Metadaten an UC3 zuliefern) | 2 Vorbereiten | – | Security Team, Data Management Team, KI-Infrastruktur, API Management Team |
+| UC6 | Pilot zulassen & Status der Referenz freischalten | 3 Freigeben | – | KI Governance Team |
+| UC7 | Registrierungsreferenz & Status bei jeder KI-Anfrage prüfen | 4 Durchsetzen | Plattform-Teams Windows, Unix, Mainframe | KI-Infrastruktur, API Management Team |
+| UC8 | Inventar & Status führen und auswerten | 5 Betreiben | – | KI Governance Team, KI Strategy Team, KI Council |
+| UC9 | Betrieb überwachen & Incidents melden | 5 Betreiben | KI-Projektteam oder KI-User | KI-Infrastruktur, Security Team |
+| UC10 | Rezertifizierung bei Änderung von Modell, Daten oder Regulierung | 5 Betreiben | Business und Process Owner | KI Governance Team |
+| UC11 | KI-Lösung stilllegen & Referenz sperren | 6 Beenden | Business und Process Owner | KI Governance Team, KI-Infrastruktur |
+| UC12 | Schatten-KI erkennen & nachregistrieren | 4 Durchsetzen | – | Security Team, API Management Team |
+
+### Gates und Übergänge
+
+| Von | Übergang | Nach |
+|---|---|---|
+| UC1 | Gate1-Onboarding | UC2 |
+| UC2 | Gate2-Metadata | UC3 |
+| UC3 | Gate3-AskSignoff | UC4 |
+| UC4 | Gate4-Approved | UC6 |
+| UC6 | Gate5-PilotLive | UC7 |
+| UC1 | RefIssued (Referenz liegt ab Registrierung vor) | UC7 |
+| UC1, UC3, UC6, UC11 | Status- und Owner-Meldungen | UC8 |
+| UC9 | Findings | UC10 |
+| UC10 | ReReview | UC4 |
+| UC12 | ForceOnboarding | UC1 |
+
+### Elementare Use Cases der Teams
+
+| Nr. | Use Case | Organisation | Akteur |
+|---|---|---|---|
+| Z1 | KI-Vision, Roadmap & Use-Case-Portfolio steuern | zentral | KI Strategy Team |
+| Z2 | KI-Grundsätze, Checkliste & Usage Policy pflegen | zentral | KI Governance Team |
+| Z3 | Rollen & Betriebsstandards MLOps und LLMOps vorgeben | zentral | IT Governance Team |
+| Z4 | Informationssicherheit & Zugriffsschutz durchsetzen | zentral | Security Team |
+| Z5 | Datenkatalog, Lineage & Datenqualität pflegen | zentral | Data Management Team |
+| Z6 | KI-Plattform, Modelle & Guardrails bereitstellen | zentral | KI-Infrastruktur |
+| Z7 | API-Gateway & Zugriffsschlüssel verwalten | zentral | API Management Team |
+| Z8 | AI Literacy schulen & Champions-Netzwerk führen | zentral | KI Enablement & Training Team |
+| D1 | Use Case ideieren & mit AI Canvas validieren | dezentral | KI-Projektteam oder KI-User, KI-Champions im Fachbereich |
+| D2 | Wertbeitrag messen & Akzeptanz sichern | dezentral | Business und Process Owner |
+| D3 | Lokale Regulatorik prüfen | dezentral | Länder-Compliance und Legal |
+
+### Checkliste (Detail zu UC2) und Review (Detail zu UC4)
+
+| Checklisten-Block | Inhalt | Approval-Schritt | Prüfende Akteure |
+|---|---|---|---|
+| – | Vollständigkeit prüfen & Prüftiefe nach Risikoklasse festlegen | A0 | KI Governance Team |
+| C1 Zweck & Nutzen | Use-Case-Beschreibung, Art der KI, Impact und Feasibility, erwarteter Nutzen | A1 | KI Strategy Team |
+| C2 Betriebskonzept | Status im Lebenszyklus, Qualität, Kosten, Modell-Updates, Monitoring, Buy/Build/Customize | A2 (prüft zusätzlich die Ownership aus UC3) | IT Governance Team |
+| C3 Technologie & Schnittstellen | Zielplattform, Modell und Hosting, Bill of Material, APIs, Guardrails | A3 | KI-Infrastruktur, API Management Team |
+| C4 Daten | Datenquellen und Owner, Klassifikation, Datenqualität, Katalog und Lineage | A4 | Data Management Team, Security Team |
+| C5 Compliance & Ethik | Risikoklasse EU AI Act, Länder-Regulatorik, Datenschutz, vertrauenswürdige KI | A5 | KI Governance Team, Länder-Compliance und Legal, Security Team |
+| C6 Kompetenzen & Change Management | AI Literacy der Nutzenden, Einführungsplan | A6 | KI Enablement & Training Team |
+| – | Schlussentscheid: Freigabe, Freigabe mit Auflagen oder Rückweisung | A7 | KI Governance Team, KI Council |
+
+### Akteure
+
+| Akteur | Organisation | Aufgabe | Use Cases | Review-Schritte |
+|---|---|---|---|---|
+| KI Strategy Team | zentral | Vision, Roadmap und Portfolio steuern | UC4, UC8, Z1 | A1 |
+| KI Council (Decision Body) | zentral | Bereichsübergreifend entscheiden | UC4, UC8 | A7 |
+| IT Governance Team | zentral | Rollen und Betriebsstandards vorgeben | Z3 | A2 |
+| KI Governance Team | zentral | KI-Grundsätze, Checkliste und Freigabe verantworten | UC4, UC6, UC8, UC10, UC11, Z2 | A0, A5, A7 |
+| Security Team | zentral | Informationssicherheit durchsetzen, Schatten-KI erkennen | UC5, UC9, UC12, Z4 | A4, A5 |
+| Data Management Team | zentral | Datenkatalog, Lineage und Datenqualität pflegen | UC5, Z5 | A4 |
+| KI-Infrastruktur | zentral | Plattform und Modelle bereitstellen, Referenz prüfen | UC5, UC7, UC9, UC11, Z6 | A3 |
+| API Management Team | zentral | API-Gateway verwalten, Referenz prüfen | UC5, UC7, UC12, Z7 | A3 |
+| KI Enablement & Training Team | zentral | Onboarding begleiten, AI Literacy schulen | UC1, Z8 | A6 |
+| KI-Projektteam oder KI-User | dezentral | Lösung registrieren, dokumentieren und betreiben | UC1, UC2, UC3, UC9, D1 | – |
+| Business und Process Owner | dezentral | Ownership tragen, Nutzen verantworten, stilllegen | UC3, UC10, UC11, D2 | – |
+| Data Owner und Data Steward der Domäne | dezentral | Daten der Domäne verantworten | UC3 | – |
+| Länder-Compliance und Legal | dezentral | Lokale Regulatorik prüfen | UC4, D3 | A5 |
+| Plattform-Teams Windows, Unix, Mainframe | dezentral | Referenz auf ihrer Plattform verlangen | UC7 | – |
+| KI-Champions im Fachbereich | dezentral | Use Cases im Fachbereich anstossen | D1 | – |
+
+
+## KI-Solution-Registrierung - Use Cases - Visual
 
 
 ```mermaid
