@@ -384,7 +384,7 @@ gantt
 
 
 
-## Abbildung 2: Value Proposition Canvas der Parkhaus-Lösung
+## Value Proposition Canvas der Parkhaus-Lösung
 
 Das Lösungsangebot (Value Map) passt zum Kundenprofil (Jobs, Pains, Gains). Kernbotschaft: Der Fit entsteht nicht durch die Prognosekurve, sondern durch die Entscheidungsantwort.
 
@@ -413,7 +413,7 @@ flowchart LR
 
 ---
 
-## Abbildung 3: Reifegradmodell Data und AI
+## Reifegradmodell Data und AI
 
 Einordnung des Projekts: Städte/Parkleitsysteme heute auf Stufe 2–3, Zielbild Stufe 4 (Stufe 5 als Vision).
 
@@ -438,7 +438,7 @@ flowchart LR
 
 ---
 
-## Abbildung 4: LightGBM im Vergleich zu traditionellen Verfahren
+## LightGBM im Vergleich zu traditionellen Verfahren
 
 Modellwahl für die Belegungsprognose: tabellarische Zeitreihendaten mit kategorialen Merkmalen.
 
@@ -465,7 +465,7 @@ flowchart LR
 
 ---
 
-## Abbildung 5: Design-Thinking-Doppeldiamant
+## Design-Thinking-Doppeldiamant
 
 Der Prozess gemappt auf die Parkhaus-Lösung, mit Ampel-Selbstbewertung pro Phase (grün = sauber angewandt, gelb = teilweise, rot = Lücke).
 
