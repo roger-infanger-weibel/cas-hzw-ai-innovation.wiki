@@ -159,7 +159,77 @@ timeline
 ---
 
 
-## KI-Registration-Process (Governance)
+## KI-Registration-Process (Big Picture)
+
+```mermaid
+---
+config:
+  theme: default
+  themeCSS: |
+    .label, .nodeLabel, .edgeLabel, text {
+      font-size: 24px !important;
+    }
+---
+
+block-beta
+  columns 7
+
+  L1["Dezentrale<br/>Organisation"]
+  PT["KI-Projektteam<br/>oder KI-User"]
+  DO["Data Owner<br/>der Domäne"]
+  LC["Länder-Compliance<br/>und Legal"]
+  PL["Plattform-Teams<br/>Windows, Unix, Mainframe"]
+  BO["Business &<br/>Process Owner"]:2
+
+  space:7
+
+  L2["Zentrale<br/>KI-Registrierung"]
+  P1(["<b>1 Registrieren</b><br/>UC1 Referenz erhalten"])
+  P2(["<b>2 Vorbereiten</b><br/>UC2 Checkliste<br/>UC3 Ownership & Metadaten"])
+  P3(["<b>3 Freigeben</b><br/>UC4 Review<br/>UC6 Pilot zulassen"])
+  P4(["<b>4 Durchsetzen</b><br/>UC7 Referenz & Status prüfen<br/>UC12 Schatten-KI erkennen"])
+  P5(["<b>5 Betreiben</b><br/>UC8 Inventar, UC9 Monitoring<br/>UC10 Rezertifizierung"])
+  P6(["<b>6 Beenden</b><br/>UC11 Stilllegen &<br/>Referenz sperren"])
+
+  space:7
+
+  L3["Zentrale<br/>Organisation"]
+  EN["<b>Befähigung</b><br/>KI Enablement<br/>& Training"]
+  KO["<b>Kontrolle</b><br/>Security<br/>Data Management"]
+  ST["<b>Steuerung</b><br/>KI Strategy, KI Council<br/>KI Governance, IT Governance"]
+  TE["<b>Technik</b><br/>KI-Infrastruktur<br/>API Management"]:2
+  space
+
+  PT --- P1
+  PT --- P2
+  DO --- P2
+  LC --- P3
+  PL --- P4
+  BO --- P5
+  BO --- P6
+
+  P1 --- EN
+  P2 --- KO
+  P3 --- KO
+  P3 --- ST
+  P4 --- TE
+  P5 --- TE
+  P5 --- ST
+  P6 --- TE
+  P6 --- ST
+
+  classDef usecase fill:#FFFFFF,stroke:#444444,stroke-width:1.5px,color:#111111
+  classDef dezTeam fill:#FFE3C2,stroke:#C46A12,stroke-width:2px,stroke-dasharray:6 4,color:#111111
+  classDef zenTeam fill:#CFE0FF,stroke:#1F4FA3,stroke-width:2px,color:#111111
+  classDef bandLabel fill:#FFFFFF,stroke:#FFFFFF,color:#111111,font-weight:bold
+  class P1,P2,P3,P4,P5,P6 usecase
+  class PT,DO,LC,PL,BO dezTeam
+  class EN,KO,ST,TE zenTeam
+  class L1,L2,L3 bandLabel
+```
+
+## KI-Solution-Registierung - Use Cases
+
 
 ```mermaid
 ---
@@ -288,61 +358,10 @@ KIInfra -- Z6
 APIMgmtTeam -- Z7
 KIEnablement -- Z8
 KIEnablement -- AIChampion
+KIEnablement -- UC1
+KIGovernance -- UC11
+KIInfra -- UC11
 Z2 -- Checklist --> UC2
-```
-
-## KI-Solution-Registierung 
-
-
-```mermaid
-usecase-beta
-direction TB
-
-  actor ProjectTeam("KI-Projektteam")
-
-%% System Boundaries & Use Cases
-systemBoundary "KI-Registration-Process (Governance)"
-  UC1("UC1: KI-Lösung registrieren")
-  UC2("UC2: Dokumentation einreichen & Checkliste bearbeiten")
-  UC3("UC3: Metadaten & Stakeholderlist & Bill of Material pflegen")
-  UC4("UC4: Review durchführen & Freigabe erteilen")
-end
-
-%% Actor-to-Use-Case Relationships
-ProjectTeam --> UC1
-ProjectTeam --> UC2
-ProjectTeam --> UC3
-UC1 -- Gate1-Onboarding --> UC2
-UC2 -- Gate2-Metadata --> UC3
-UC3 -- Gate3-AskSignoff --> UC4
-
-systemBoundary "Central Teams (Datafeed)"
-  actor KIStrategyteam("KI Strategy Team")
-  actor ITGovernance("IT Governance Team")
-  actor KIGovernance("KI Governance Team")
-  actor SecurityTeam("Security Team")
-  actor DataMgmtTeam("Data Management Team")
-  actor KIInfra("KI-Infrastruktur")
-  actor APIMgmtTeam("API Management Team")
-  UC5("UC5: Datafeed Central Config Mgmt")
-end
-
-
-KIStrategyteam -- UC4
-KIGovernance -- KIStrategyteam
-ITGovernance -- KIGovernance
-ITGovernance -- SecurityTeam
-ITGovernance -- DataMgmtTeam
-KIGovernance -- KIInfra
-ITGovernance -- APIMgmtTeam
-
-SecurityTeam -- UC5
-DataMgmtTeam -- UC5
-KIInfra -- UC5
-APIMgmtTeam -- UC5
-
-%% Use-Case-to-Use-Case Dependencies
-UC5 ..> : include UC3
 ```
 
 
@@ -468,11 +487,127 @@ flowchart LR
     classDef raum fill:#e0e7ff,stroke:#4338ca,color:#1f2937
 ```
 
-> Grün = sauber angewandt · Gelb = teilweise · Rot = Lücke. Prozessmodell nach Brown (2008); Systematisierung nach HWZ (2026e).
+## KI-Registrierung Checkliste - Detail UC2
 
+```mermaid
+---
+config:
+  theme: default
+  themeCSS: |
+    .label, .nodeLabel, .edgeLabel, text {
+      font-size: 18px !important;
+    }
 ---
 
-## Abbildung 6: Stakeholder-Matrix nach Einfluss und Interesse
+usecase-beta
+direction TB
+
+actor ProjectTeam("KI-Projektteam oder KI-User")
+
+systemBoundary "UC2: KI-Checkliste zur Vorbereitung (Detail)"
+  UC2("UC2: Dokumentation einreichen & Checkliste bearbeiten")
+  C1("C1: Zweck & Nutzen")
+  C2("C2: Betriebskonzept")
+  C3("C3: Technologie & Schnittstellen")
+  C4("C4: Daten")
+  C5("C5: Compliance & Ethik")
+  C6("C6: Kompetenzen & Change Management")
+  UC3("UC3: Ownership, Metadaten & Stakeholderlist festlegen und pflegen")
+  UC4("UC4: Review durchführen & Freigabe erteilen")
+end
+
+ProjectTeam --> UC2
+ProjectTeam --> UC3
+UC2 -- includes --> C1
+UC2 -- includes --> C2
+UC2 -- includes --> C3
+UC2 -- includes --> C4
+UC2 -- includes --> C5
+UC2 -- includes --> C6
+UC2 -- Gate2-Metadata --> UC3
+UC3 -- Gate3-AskSignoff --> UC4
+```
+
+## KI-Registrierung Review - Detail zu UC4
+
+```mermaid
+---
+config:
+  theme: default
+  themeCSS: |
+    .label, .nodeLabel, .edgeLabel, text {
+      font-size: 18px !important;
+    }
+---
+
+usecase-beta
+direction TB
+
+actor ProjectTeam("KI-Projektteam oder KI-User")
+
+systemBoundary "UC4: Review & Freigabe (Detail)"
+  UC2("UC2: Dokumentation einreichen & Checkliste bearbeiten")
+  A0("A0: Vollständigkeit prüfen & Prüftiefe nach Risikoklasse festlegen")
+  A1("A1: Approval Zweck & Nutzen")
+  A2("A2: Approval Ownership & Betrieb")
+  A3("A3: Approval Technologie & Schnittstellen")
+  A4("A4: Approval Daten")
+  A5("A5: Approval Compliance & Ethik")
+  A6("A6: Approval Kompetenzen & Change Management")
+  A7("A7: Schlussentscheid treffen")
+  UC6("UC6: Pilot zulassen & Status der Referenz freischalten")
+  UC10("UC10: Rezertifizierung bei Änderung von Modell, Daten oder Regulierung")
+end
+
+ProjectTeam --> UC2
+UC2 -- Gate3-AskSignoff --> A0
+A0 -- Incomplete --> UC2
+A0 -- StartReview --> A1
+A0 -- StartReview --> A2
+A0 -- StartReview --> A3
+A0 -- StartReview --> A4
+A0 -- StartReview --> A5
+A0 -- StartReview --> A6
+A1 -- Signoff --> A7
+A2 -- Signoff --> A7
+A3 -- Signoff --> A7
+A4 -- Signoff --> A7
+A5 -- Signoff --> A7
+A6 -- Signoff --> A7
+A7 -- Gate4-Approved --> UC6
+A7 -- ApprovedWithConditions --> UC10
+A7 -- Rejected --> UC2
+
+systemBoundary "Reviewer"
+  actor KIGovernance("KI Governance Team")
+  actor KICouncil("KI Council als Decision Body")
+  actor KIStrategyteam("KI Strategy Team")
+  actor ITGovernance("IT Governance Team")
+  actor KIInfra("KI-Infrastruktur")
+  actor APIMgmtTeam("API Management Team")
+  actor DataMgmtTeam("Data Management Team")
+  actor SecurityTeam("Security Team")
+  actor LocalCompliance("Compliance und Legal")
+  actor KIEnablement("KI Enablement & Training Team")
+end
+
+KIGovernance -- A0
+KIStrategyteam -- A1
+ITGovernance -- A2
+KIInfra -- A3
+APIMgmtTeam -- A3
+DataMgmtTeam -- A4
+SecurityTeam -- A4
+KIGovernance -- A5
+LocalCompliance -- A5
+SecurityTeam -- A5
+KIEnablement -- A6
+KIGovernance -- A7
+KICouncil -- A7
+
+```
+
+## Stakeholder-Matrix nach Einfluss und Interesse
 
 Kernaussage: Die Parkhausbetreiber sind vom Risikoträger zum Nutzniesser zu entwickeln.
 
@@ -495,7 +630,7 @@ quadrantChart
 
 ---
 
-## Abbildung 7: Umsetzungs-Roadmap über zwölf Monate
+## Umsetzungs-Roadmap über zwölf Monate
 
 Vier Phasen vom Fundament bis zum Weiterführungsentscheid.
 
