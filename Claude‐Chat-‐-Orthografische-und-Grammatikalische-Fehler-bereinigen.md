@@ -1,0 +1,7 @@
+Hier ein Beispiel von meiner Anwendung:
+
+<img alt="image" src="https://github.com/user-attachments/assets/4d948dce-a115-4a18-a12c-414369b47392" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/7e24b2be-0d13-42d2-9833-e0e4cf45980d" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/420402a3-6e08-4872-b4f2-5cde42cefaef" />
