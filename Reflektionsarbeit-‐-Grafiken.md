@@ -4,7 +4,7 @@ Erstellung der Bilder mit mermaid.live - wie auch mit Support von Claude und Gem
 
 ---
 
-## Abbildung : Learning Journey
+## Learning Journey
 
 ```mermaid
 flowchart TB
@@ -65,7 +65,7 @@ flowchart TB
 
 
 
-## Abbildung : Four types of analytics
+## Four types of analytics
 ```mermaid
 flowchart LR
     Q["Question<br/><i>Auto oder ÖV?</i>"]:::band --> D["Data<br/><i>Crawler · 5 Städte<br/>Wetter · Events</i>"]:::band
@@ -89,7 +89,7 @@ flowchart LR
 ```
 
 
-## Abbildung 2: Reifegradmodell Data und AI
+## Reifegradmodell Data und AI
 
 Einordnung des Projekts: Städte/Parkleitsysteme heute auf Stufe 2–3, Zielbild Stufe 4 (Stufe 5 als Vision).
 
@@ -114,7 +114,7 @@ flowchart LR
 
 ---
 
-## Abbildung 3: LightGBM im Vergleich zu traditionellen Verfahren
+## LightGBM im Vergleich zu traditionellen Verfahren
 
 Modellwahl für die Belegungsprognose: tabellarische Zeitreihendaten mit kategorialen Merkmalen.
 
@@ -141,7 +141,7 @@ flowchart LR
 
 ---
 
-## Abbildung 4: Umsetzungs-Roadmap 
+## Umsetzungs-Roadmap 
 
 Vier Phasen vom Fundament bis zum Weiterführungsentscheid.
 
@@ -159,7 +159,139 @@ timeline
 ---
 
 
-## Abbildung: KI-Solution-Registierung 
+## KI-Registration-Process (Governance)
+
+```mermaid
+---
+config:
+  theme: default
+  themeCSS: |
+    .label, .nodeLabel, .edgeLabel, text {
+      font-size: 18px !important;
+    }
+---
+
+usecase-beta
+direction TB
+
+systemBoundary "Decentralized Orgs"
+  actor ProjectTeam("KI-Projektteam oder KI-User")
+  actor BusinessOwner("Business und Process Owner")
+  actor DataSteward("Data Owner und Data Steward der Domäne")
+  actor LocalCompliance("Länder-Compliance und Legal")
+  actor PlatformTeams("Plattform-Teams Windows, Unix, Mainframe")
+  actor AIChampion("KI-Champions im Fachbereich")
+  D1("D1: Use Case ideieren & mit AI Canvas validieren")
+  D2("D2: Wertbeitrag messen & Akzeptanz sichern")
+  D3("D3: Lokale Regulatorik prüfen")
+end
+
+systemBoundary "KI-Registration-Process (Governance)"
+  UC1("UC1: KI-Lösung registrieren & Registrierungsreferenz erhalten")
+  UC2("UC2: Dokumentation einreichen & Checkliste bearbeiten")
+  UC3("UC3: Ownership, Metadaten & Stakeholderlist festlegen und pflegen")
+  UC4("UC4: Review durchführen & Freigabe erteilen")
+  UC6("UC6: Pilot zulassen & Status der Referenz freischalten")
+  UC7("UC7: Registrierungsreferenz & Status bei jeder KI-Anfrage prüfen")
+  UC8("UC8: Inventar & Status führen und auswerten")
+  UC9("UC9: Betrieb überwachen & Incidents melden")
+  UC10("UC10: Rezertifizierung bei Änderung von Modell, Daten oder Regulierung")
+  UC11("UC11: KI-Lösung stilllegen & Referenz sperren")
+  UC12("UC12: Schatten-KI erkennen & nachregistrieren")
+end
+
+ProjectTeam --> UC1
+ProjectTeam --> UC2
+ProjectTeam --> UC3
+ProjectTeam --> UC9
+ProjectTeam --> D1
+UC1 -- Gate1-Onboarding --> UC2
+UC1 -- RefIssued --> UC7
+UC1 -- StatusRegistered --> UC8
+UC2 -- Gate2-Metadata --> UC3
+UC3 -- Gate3-AskSignoff --> UC4
+UC4 -- Gate4-Approved --> UC6
+UC6 -- Gate5-PilotLive --> UC7
+UC6 -- StatusUpdate --> UC8
+UC9 -- Findings --> UC10
+UC10 -- ReReview --> UC4
+UC3 -- OwnerUpdate --> UC8
+UC11 -- StatusRetired --> UC8
+UC12 -- ForceOnboarding --> UC1
+
+BusinessOwner --> UC11
+BusinessOwner --> UC10
+BusinessOwner --> D2
+AIChampion --> D1
+DataSteward --> UC3
+BusinessOwner --> UC3
+LocalCompliance --> UC4
+LocalCompliance --> D3
+PlatformTeams --> UC7
+
+systemBoundary "Centralized Orgs"
+  actor KIStrategyteam("KI Strategy Team")
+  actor KICouncil("KI Council als Decision Body")
+  actor ITGovernance("IT Governance Team")
+  actor KIGovernance("KI Governance Team")
+  actor SecurityTeam("Security Team")
+  actor DataMgmtTeam("Data Management Team")
+  actor KIInfra("KI-Infrastruktur")
+  actor APIMgmtTeam("API Management Team")
+  actor KIEnablement("KI Enablement & Training Team")
+  UC5("UC5: Datafeed Central Config Mgmt")
+  Z1("Z1: KI-Vision, Roadmap & Use-Case-Portfolio steuern")
+  Z2("Z2: KI-Grundsätze, Checkliste & Usage Policy pflegen")
+  Z3("Z3: Rollen & Betriebsstandards MLOps und LLMOps vorgeben")
+  Z4("Z4: Informationssicherheit & Zugriffsschutz durchsetzen")
+  Z5("Z5: Datenkatalog, Lineage & Datenqualität pflegen")
+  Z6("Z6: KI-Plattform, Modelle & Guardrails bereitstellen")
+  Z7("Z7: API-Gateway & Zugriffsschlüssel verwalten")
+  Z8("Z8: AI Literacy schulen & Champions-Netzwerk führen")
+end
+
+KIStrategyteam -- UC4
+KIGovernance -- KIStrategyteam
+ITGovernance -- KIGovernance
+ITGovernance -- SecurityTeam
+ITGovernance -- DataMgmtTeam
+KIGovernance -- KIInfra
+ITGovernance -- APIMgmtTeam
+
+SecurityTeam -- UC5
+DataMgmtTeam -- UC5
+KIInfra -- UC5
+APIMgmtTeam -- UC5
+UC5 ..> : include UC3
+
+KICouncil -- UC4
+KICouncil -- KIStrategyteam
+KIGovernance -- UC4
+KIGovernance -- UC6
+KIGovernance -- UC8
+KIGovernance -- UC10
+KIInfra -- UC7
+APIMgmtTeam -- UC7
+KIInfra -- UC9
+SecurityTeam -- UC9
+SecurityTeam -- UC12
+APIMgmtTeam -- UC12
+KIStrategyteam -- UC8
+KICouncil -- UC8
+
+KIStrategyteam -- Z1
+KIGovernance -- Z2
+ITGovernance -- Z3
+SecurityTeam -- Z4
+DataMgmtTeam -- Z5
+KIInfra -- Z6
+APIMgmtTeam -- Z7
+KIEnablement -- Z8
+KIEnablement -- AIChampion
+Z2 -- Checklist --> UC2
+```
+
+## KI-Solution-Registierung 
 
 
 ```mermaid
