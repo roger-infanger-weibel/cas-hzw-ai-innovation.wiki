@@ -285,24 +285,3 @@ KIGovernance -- UC11
 KIInfra -- UC11
 Z2 -- Checklist --> UC2
 ```
-
-
-### Alternative (Gantt)
-
-```mermaid
-gantt
-    title Umsetzungs-Roadmap (12 Monate)
-    dateFormat X
-    axisFormat %s
-    section Phase 1
-    Fundament & Datenstrategie      :0, 2
-    section Phase 2
-    Modellreife & Nutzererlebnis    :2, 4
-    section Phase 3
-    Pilotpartnerschaft & Governance :4, 8
-    section Phase 4
-    Bewährung & Entscheidung        :8, 12
-```
-
-
-
