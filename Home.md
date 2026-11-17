@@ -16,6 +16,8 @@ Code: https://github.com/roger-infanger-weibel/parkhaus-data-crawler/blob/main/R
 - 202608: Improved UX solution - based on personas
 - 202609: Monitor R² Value - should be better next 2 weeks - as some parameters have been optimized
 - 202609: First steps with Claude Agents / Cloud Routines - what will provide latest news and update my Glossary on a weekly base
+- 202610: Dataquality-Issues with St.Gallen Datafeed - Reported and was fixed by Provider (https://daten.stadt.sg.ch/)
+- 202611: Update Certificates and add monitoring for due dates
 
 ## Solution 
 | Topic | App| Description | CodeURL | 
