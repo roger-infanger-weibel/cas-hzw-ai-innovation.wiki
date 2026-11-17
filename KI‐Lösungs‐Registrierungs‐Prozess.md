@@ -1,4 +1,9 @@
+:construction_worker: **Draft - Concept Idea** :construction_worker:
+
 # KI-Lösungs-Registrierungs-Prozess (Big Picture)
+
+
+
 
 ```mermaid
 ---
