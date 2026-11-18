@@ -79,7 +79,7 @@ flowchart LR
     PR --> DEC
     PS --> DEC
     DEC --> AC["Action<br/><i>rechtzeitig umsteigen</i>"]:::band
-    AC --> VA["Value<br/><i>planbar ankommen,<br/>ÖV entlastet</i>"]:::val
+    AC --> VA["Value<br/><i>planbar ankommen,<br/>weniger Stau</i>"]:::val
     VA -. "Feedback = Learning Loops" .-> D
     classDef band fill:#2563eb,stroke:#1e3a8a,color:#ffffff
     classDef val fill:#bbf7d0,stroke:#16a34a,color:#1f2937
