@@ -1,3 +1,5 @@
+<img width="785" height="88" alt="image" src="https://github.com/user-attachments/assets/d6f7db40-4f61-48a8-ba62-aea0ba4adc28" />
+
 # HWZ CAS AI Innovation Management: Kompakte Konzept- & Methodikübersicht 
 
 *Basierend auf 27 Quellen*
