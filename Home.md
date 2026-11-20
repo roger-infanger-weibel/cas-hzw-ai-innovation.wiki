@@ -4,10 +4,10 @@ Willkommen in meinem Wiki zum **CAS AI Innovation Management (HWZ)**.
 
 | Seite | Inhalt |
 | --- | --- |
-| [Konzept- & Methodikübersicht Seminare](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Reflektionsarbeit-%E2%80%90-Konzept%E2%80%90-%26-Methodik%C3%BCbersicht-Seminare) | Frameworks, Scoring-Modelle und Methoden aus den HWZ-Seminaren und dem IBM AI Developer Certificate, mit Folien-Referenzen |
-| [KI-Tools, Technologien & Tech-Stack](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Reflektionsarbeit-%E2%80%90-Kompakte-KI%E2%80%90Tools%2C-Technologien-%26-Tech%E2%80%90Stack-%C3%9Cbersicht) | KI-Assistenten, Vibe-Coding-Tools, Programmiersprachen, ML-Frameworks und Automations-Infrastruktur |
-| [Onepager der Seminare](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Reflektionsarbeit-%E2%80%90-Onepager-der-Seminare) | Je ein Onepager pro Seminar, erstellt mit Gemini Notebook |
-| [Grafiken](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Reflektionsarbeit-%E2%80%90-Grafiken) | Abbildungen als Mermaid-Diagramme: Learning Journey, Reifegradmodell, Value Proposition Canvas, Double Diamond, Stakeholder-Matrix, Roadmap u. a. |
+| [Konzept- & Methodikübersicht Seminare](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Konzept%E2%80%90-%26-Methodik%C3%BCbersicht-Seminare) | Frameworks, Scoring-Modelle und Methoden aus den HWZ-Seminaren und dem IBM AI Developer Certificate, mit Folien-Referenzen |
+| [KI-Tools, Technologien & Tech-Stack](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Kompakte-KI%E2%80%90Tools%2C-Technologien-%26-Tech%E2%80%90Stack-%C3%9Cbersicht) | KI-Assistenten, Vibe-Coding-Tools, Programmiersprachen, ML-Frameworks und Automations-Infrastruktur |
+| [Onepager der Seminare](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Onepager-der-Seminare) | Je ein Onepager pro Seminar, erstellt mit Gemini Notebook |
+| [Grafiken](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Grafiken) | Abbildungen als Mermaid-Diagramme: Learning Journey, Reifegradmodell, Value Proposition Canvas, Double Diamond, Stakeholder-Matrix, Roadmap u. a. |
 | [Systematische Übersicht der Kernkonzepte](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Systematische-%C3%9Cbersicht-der-Kernkonzepte-und-Methoden) | Ausführliche Herleitung der Kernkonzepte im Gesamtmodell der KI-Transformation |
 | [Basics from Agentic AI](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Basics-from-Agentic-AI) | Vom Prompt zum Agenten: Prompt-, Context- und Harness-Engineering; Architekturvergleich von Agenten bis modularem Code |
 
