@@ -7,7 +7,7 @@ Begleitmaterial zur Reflektionsarbeit im CAS AI Innovation Management (HWZ).
 | Seite | Inhalt |
 | --- | --- |
 | [Konzept- & Methodikübersicht Seminare](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Konzept%E2%80%90-%26-Methodik%C3%BCbersicht-Seminare) | Kompakte Übersicht aller Frameworks, Scoring-Modelle und Methoden aus den HWZ-Seminaren und dem IBM AI Developer Certificate, mit Folien-Referenzen und Kürzelverzeichnis |
-| [Grafiken](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Grafiken) | Abbildungen der Arbeit als Mermaid-Diagramme: Learning Journey, Reifegradmodell, Value Proposition Canvas, Double Diamond, KI-Registrierung, Stakeholder-Matrix, Roadmap u. a. |
+| [Grafiken](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Mermaid) | Abbildungen der Arbeit als Mermaid-Diagramme: Learning Journey, Reifegradmodell, Value Proposition Canvas, Double Diamond, KI-Registrierung, Stakeholder-Matrix, Roadmap u. a. |
 | [Onepager der Seminare](https://github.com/roger-infanger-weibel/cas-hzw-ai-innovation/wiki/Kompendium-%E2%80%90-Onepager-der-Seminare) | Je ein Onepager pro Seminar (AI Management, AI Use Cases, KI-Projekte, AI & Analytical Thinking, KI im Innovationsprozess, Innovation im Führungsalltag, IBM AI Developer), erstellt mit Gemini Notebook |
 
 # Parkhaus Crawler
