@@ -1,4 +1,7 @@
-:construction_worker: **Draft - Concept Idea** :construction_worker:
+:construction_worker: **Draft - Concept Idea  :construction_worker:
+
+:construction_worker: Kern-Inhalt wurde von mir und Nachvalidierung/Erweiterung (Text/Mermaid) von Gemini & Claude erstellt  :construction_worker:
+
 
 # KI-Lösungs-Registrierungs-Prozess (Big Picture)
 
