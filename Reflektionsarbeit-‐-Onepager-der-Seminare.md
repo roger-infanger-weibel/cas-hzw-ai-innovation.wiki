@@ -19,4 +19,7 @@
 <img alt="image" src="https://github.com/user-attachments/assets/695a0311-9607-41f3-8026-31100ce38152" />
 
 # Innovation im Führungsalltag
-<img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/9e7f89d0-bf53-47c9-905c-39cd986534b4" />
+<img alt="image" src="https://github.com/user-attachments/assets/9e7f89d0-bf53-47c9-905c-39cd986534b4" />
+
+# IBM AI Developer
+<img alt="image" src="https://github.com/user-attachments/assets/c2a86850-aa02-4af8-af5d-b0821f4fd030" />
