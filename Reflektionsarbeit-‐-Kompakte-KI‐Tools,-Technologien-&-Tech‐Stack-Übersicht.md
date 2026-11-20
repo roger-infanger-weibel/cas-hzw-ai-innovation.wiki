@@ -1,11 +1,15 @@
-<p>
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -3px; margin-right: 6px;">
-    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
-    <path d="M8 7h6"/>
-    <path d="M8 11h8"/>
-  </svg>
-  <strong>Hinweis:</strong> Dieser Inhalt wurde mit <strong>Gemini Notebook</strong> erstellt und aufbereitet.
-</p>
+<div style="display: flex; align-items: center; gap: 14px; padding: 12px 16px; margin: 12px 0 20px 0; border-left: 4px solid #2563eb; border-radius: 6px; background: linear-gradient(90deg, rgba(37, 99, 235, 0.08) 0%, rgba(124, 58, 237, 0.05) 100%);">
+  <div style="flex-shrink: 0; width: 36px; height: 36px; border-radius: 8px; background: #2563eb; color: #ffffff; display: flex; align-items: center; justify-content: center;">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+      <path d="m14 6 1 2 2 1-2 1-1 2-1-2-2-1 2-1Z"/>
+    </svg>
+  </div>
+  <div style="line-height: 1.4;">
+    <div style="font-weight: 600; font-size: 0.98em;">Erstellt mit Gemini Notebook</div>
+    <div style="font-size: 0.86em; opacity: 0.82;">Quellengestützte Aufbereitung und Strukturierung im Rahmen des Dokuments.</div>
+  </div>
+</div>
 
 # HWZ CAS AI Innovation Management: Kompakte KI-Tools, Technologien & Tech-Stack Übersicht 
 
