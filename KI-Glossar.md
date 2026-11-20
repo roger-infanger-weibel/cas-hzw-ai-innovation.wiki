@@ -1,1 +1,0 @@
-See https://github.com/roger-infanger-weibel/ghostwriter.ai/wiki
