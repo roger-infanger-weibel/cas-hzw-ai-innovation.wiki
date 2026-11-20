@@ -1,3 +1,5 @@
+<img width="785" height="88" alt="image" src="https://github.com/user-attachments/assets/71a6acb2-4963-430e-a566-8d422b61f78c" />
+
 # Vom Prompt zum KI-Agenten: Die 3 Stufen der KI-Entwicklung
 
 <img alt="Gemini_Generated_Image_fnuc53fnuc53fnuc" src="https://github.com/user-attachments/assets/f79bff86-c5b4-43a9-99e4-817205956f33" />
