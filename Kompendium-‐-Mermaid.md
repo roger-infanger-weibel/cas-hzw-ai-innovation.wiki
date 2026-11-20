@@ -1,7 +1,7 @@
-# Abbildungen der Reflexionsarbeit als Mermaid-Diagramme
+# Abbildungen im Zusammenhang Reflexionsarbeit als Mermaid-Diagramme
 
 Erstellung der Bilder mit mermaid.live - wie auch mit Support von Claude und Gemini - zur grafischen Verbesserung der Anordnung und dem Style.
-Nicht alle Bilder wurden in den Reflektionsarbeit übernommen, ich habe diese trotzdem hier belassen, da sie meinen Weg zur Arbeit dokumentieren.
+Ich habe nur weniges in den Reflektionsarbeit verwendet, ich habe diese trotzdem hier belassen, da sie meinen Weg zur Arbeit dokumentieren und ich diese als Sample für weitere Zwecke verwenden kann.
 
 ---
 
