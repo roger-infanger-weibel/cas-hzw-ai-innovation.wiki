@@ -1,4 +1,5 @@
-**Der Inhalt wurde mit Gemini Notebook  erstellt**
+<img width="785" height="88" alt="image" src="https://github.com/user-attachments/assets/71a6acb2-4963-430e-a566-8d422b61f78c" />
+
 
 ## AI Management
 <img alt="image" src="https://github.com/user-attachments/assets/4e1b5bcd-039d-4015-880a-d6354c32ff85" />
