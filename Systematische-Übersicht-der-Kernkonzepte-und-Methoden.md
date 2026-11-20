@@ -1,3 +1,5 @@
+<img width="785" height="88" alt="image" src="https://github.com/user-attachments/assets/71a6acb2-4963-430e-a566-8d422b61f78c" />
+
 ### HWZ CAS AI Innovation Management: Systematische Übersicht der Kernkonzepte und Methoden
 
 Die erfolgreiche Konzeption, Bewertung und Implementierung von Künstlicher Intelligenz in Organisationen erfordert ein tiefes Zusammenspiel aus strategischer Führung, technologischer Fundierung, Governance und organisatorischer Befähigung. Im Rahmen des Studiengangs CAS AI Innovation Management an der HWZ Hochschule für Wirtschaft Zürich werden diese Anforderungen über verschiedene spezialisierte Kursmodule hinweg behandelt. Das vorliegende Referenzdokument synthetisiert die zentralen Konzepte, Modelle und Frameworks der HWZ-Lehrveranstaltungen und gliedert sie systematisch nach ihren methodischen Schwerpunkten.
