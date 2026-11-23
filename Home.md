@@ -17,7 +17,7 @@ Inhalte, die meine Claude-Agenten automatisch pflegen ([ghostwriter.ai](https://
 
 | Inhalt | Rhythmus | Links |
 | --- | --- | --- |
-| KI-News – Wochenrückblick | wöchentlich | [3-Minuten-Podcast (RSS)](https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed.xml) · [Texte](https://github.com/roger-infanger-weibel/ghostwriter.ai/tree/main/posts) |
+| KI-News – Wochenrückblick | wöchentlich | [3-Minuten-Podcast](https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/) · [Texte](https://github.com/roger-infanger-weibel/ghostwriter.ai/tree/main/posts) |
 | KI-Glossar | monatlich | [Deutsch](https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/glossary/rendered/KI-Glossar.md) · [English](https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/glossary/rendered/AI-Glossary.md) |
 
 ## Hauptlösung: KI-Parkhaus-Prognose
