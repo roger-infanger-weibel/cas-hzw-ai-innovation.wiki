@@ -6,3 +6,6 @@ Hier ein Beispiel von meiner Anwendung:
 
 <img alt="image" src="https://github.com/user-attachments/assets/6a75587a-cc29-474b-be53-e5ae406c62d5" />
 
+<img alt="image" src="https://github.com/user-attachments/assets/afdb9370-e4d2-4763-ad2a-56c5c10a3073" />
+
+
